@@ -7,7 +7,7 @@
   "title": "2×2 列联表",
   "section_json": "batch/sections/x2/x2-8-3.json",
   "output": "outputs/五册教材教参整合/x2/x2-8-3",
-  "fingerprint": "84a8af6de4dab427db680a54d851c7c35c3ddf42e679b608f23899ddd97f505a",
+  "fingerprint": "4a9e0bf1786bf6f163b0fe48a301d3dda1df0649df4fa73783c92b0328c40bfc",
   "status": "rendered",
   "questions": 8,
   "answers": 8,
@@ -42,7 +42,7 @@
   "artifact_hashes": {
     "teacher.html": "438a0dddbefe98997be7d37829d234121d24322ba5409031aa5ac95aef019627",
     "student.html": "220ade238fb80112b8c9ae046fc587015736e9dc4268bb387dddcc59875fe0d1",
-    "student.zip": "91ec56d666ead16018f2bd6d2b067b9619a437974a13e16969f7eacd6561b177",
+    "student.zip": "39c69286db4944f72681842dbf7b7a165447d1db04b593ebf22ad1de2eaa7210",
     "content.json": "18b24c1bc6c3dd24c9c5cf108d9c5a6bbfbdb7e856046f65a3851a7ea0ae791c",
     "teacher-guidance.json": "b9fae47dd3f7d69d5bba57b8d90c9f9b14163cbc77bd5cb6406751e311cdbcd4"
   }

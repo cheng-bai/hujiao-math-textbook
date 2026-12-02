@@ -7,7 +7,7 @@
   "title": "二项式定理",
   "section_json": "batch/sections/x2/x2-6-5.json",
   "output": "outputs/五册教材教参整合/x2/x2-6-5",
-  "fingerprint": "bf4c8a1a2a1b8e0e7dbd8552e6ec94a9d94a363c30bd4175152929641faca740",
+  "fingerprint": "69a5045118727cd38b605a2f4a4c134fc2b6a4b85f60ef3182ea1f680163bf9d",
   "status": "rendered",
   "questions": 19,
   "answers": 19,
@@ -129,7 +129,7 @@
   "artifact_hashes": {
     "teacher.html": "2dd343ffe96b05aa0a3e6e63eb3e9b2cf2902920203695280e565643bae5c18f",
     "student.html": "4bdd4a5fdf52dc4669e5c13adba9916f6645d224306e6513434ec452b28d9b46",
-    "student.zip": "7620213847a29c102342147fe90ff2fa8a91c77e1d77969afb282d05cc3a71fa",
+    "student.zip": "c8dc87229e9910640760232cae5d6cc840aabd9cb3540e370235bffe63f0dbb6",
     "content.json": "0f6028a34f9309c3fe29b19ed4d032028f12cd964388dc1ea3620f7c29389b54",
     "teacher-guidance.json": "a7cd2dd3881c7a9eba71c672c0a1e9504cd15e74281f43bff83636143eadb9d8"
   }

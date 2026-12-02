@@ -7,7 +7,7 @@
   "title": "计数原理在古典概率中的应用",
   "section_json": "batch/sections/x2/x2-6-4.json",
   "output": "outputs/五册教材教参整合/x2/x2-6-4",
-  "fingerprint": "bb6b75d9429dc12c864d4320537734655685acffc8a01feba48a31af17917d14",
+  "fingerprint": "7926246e0ad7d5aa616e48d73f48f3d92e934071fe82f2053aa085b427d3deb4",
   "status": "rendered",
   "questions": 10,
   "answers": 10,
@@ -79,7 +79,7 @@
   "artifact_hashes": {
     "teacher.html": "6c12a890317c7a403cd57eb47969cdf34e3581eea3e25e80fa4ca25b7c34f362",
     "student.html": "771f7b45ea9d728b8ab8ad5992273012c97270a13214de8e10a3cb827fd16a0e",
-    "student.zip": "f907375e8364292c5112495199ea35c1af6e7531a01bd059e9d0994bcc395487",
+    "student.zip": "2b126b8ff86d2a1afdd6f52bb8fc8a434cfcd1600149a4733791e172314add45",
     "content.json": "0d3019a1b0d35621d5cad27101d664b6cd1cf574506f504d1fca0b2a156e5f63",
     "teacher-guidance.json": "c49429d2d10a4c582b6c9552540c2bebb5f61ace81c69032f6e499e162a5cc5c"
   }

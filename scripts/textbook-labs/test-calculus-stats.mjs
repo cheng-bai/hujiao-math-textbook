@@ -32,7 +32,12 @@ function check(asset,s){
 }
 for(const a of specs.assets){
  assert.ok(defs[a.id]);assert.ok(a.formula.startsWith('<math '));
- for(const p of a.placements){const d=JSON.parse(fs.readFileSync(new URL(`../../batch/sections/${p.sectionId.split('-')[0]}/${p.sectionId}.json`,import.meta.url),'utf8'));const i=Number(p.afterBlockId.split('-b').at(-1));assert.equal(d.blocks[i].type,'prose');}
+ for(const placement of a.placements){
+  const section=JSON.parse(fs.readFileSync(new URL(`../../batch/sections/${placement.sectionId.split('-')[0]}/${placement.sectionId}.json`,import.meta.url),'utf8'));
+  const targets=section.blocks.filter((block,index)=>(block.id??`${placement.sectionId}-b${index}`)===placement.afterBlockId);
+  assert.equal(targets.length,1,placement.afterBlockId);
+  assert.equal(targets[0].type,'prose',placement.afterBlockId);
+ }
  check(a,a.initial);let all=[{...a.initial}];for(const c of a.controls){const choices=c.type==='select'?c.options.map(x=>x.value):[c.min,(c.min+c.max)/2,c.max];all=all.flatMap(s=>choices.map(x=>({...s,[c.key]:x})));}for(const s of all)check(a,s);
 }
 const asset=id=>specs.assets.find(a=>a.id===id);

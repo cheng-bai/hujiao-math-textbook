@@ -72,7 +72,7 @@
           "start": 318,
           "end": 473,
           "kind": "concept",
-          "title": "教材概念与条件",
+          "title": "随机变量",
           "id": "x2-7-2-definition-3-0",
           "origin": "editorial-emphasis"
         },
@@ -80,7 +80,7 @@
           "start": 616,
           "end": 646,
           "kind": "concept",
-          "title": "教材概念与条件",
+          "title": "随机变量的分布",
           "id": "x2-7-2-definition-3-1",
           "origin": "editorial-emphasis"
         }
@@ -281,7 +281,7 @@
           "start": 5,
           "end": 75,
           "kind": "concept",
-          "title": "教材概念与条件",
+          "title": "数学期望（均值）",
           "id": "x2-7-2-definition-11-0",
           "origin": "editorial-emphasis"
         },
@@ -289,15 +289,15 @@
           "start": 82,
           "end": 162,
           "kind": "concept",
-          "title": "教材概念与条件",
+          "title": "期望的加权平均含义",
           "id": "x2-7-2-definition-11-1",
           "origin": "editorial-emphasis"
         },
         {
-          "start": 315,
-          "end": 334,
-          "kind": "concept",
-          "title": "教材概念与条件",
+          "start": 164,
+          "end": 435,
+          "kind": "formula",
+          "title": "期望的计算公式",
           "id": "x2-7-2-definition-11-2",
           "origin": "editorial-emphasis"
         }
@@ -393,7 +393,7 @@
           "start": 260,
           "end": 384,
           "kind": "concept",
-          "title": "教材概念与条件",
+          "title": "常数随机变量的期望",
           "id": "x2-7-2-definition-15-0",
           "origin": "editorial-emphasis"
         }
@@ -445,19 +445,19 @@
     {
       "type": "question",
       "title": "练习7.2(2) · 2",
-      "markdown": "2. 从一个放有大小与质地相同的 5 个白球、4 个黑球的罐子中不放回地摸 3 个球, 用 $X$ 表示摸到的白球数. 求 $X$ 的期望.\n\n通过前面的学习，我们不仅能够时刻感知无处不在的随机性， 还能够感知随机性的大小. 一般来说, 如果某件事发生的可能性很大或者很小, 它的随机性就相对较小. 例如, 抛掷一枚硬币, 正面和反面朝上的概率都是 $\\frac{1}{2}$ ,而掷一颗骰子得到 “ 6 ”与 “非 6 ”两个结果的概率则是 $\\frac{1}{6}$ 与 $\\frac{5}{6}$ . 相比之下,抛掷硬币的结果更不确定,所以随机性更大. 与之比较, 买彩票中奖的概率要小很多, 因此随机性更小. 人们经常把随机性很小 (概率接近 0 或 1 ) 的事件近似为确定的事件，即近似确定不发生或近似确定发生，此时，就模糊了确定性和随机性的界限，把“确定”当作是随机性非常小的代名词.\n\n期望大体上表示一个随机变量的“中间”态. 随机变量的取值虽不确定, 但总是分布在期望的两侧, 可能远也可能近. 通俗地说, 如果一个随机变量分布在期望两侧比较远的地方, 就说这个随机变量比较分散. 反过来, 如果一个随机变量分布在期望两侧比较近的地方, 就说这个随机变量比较集中.\n\n数学上用什么指标来衡量随机变量的分散度呢? 按照上面的分析,对随机变量 $X$ 而言,我们用 $X$ 与其期望的偏差的平方的期望, 即\n\n$$\nE\\left\\lbrack  {\\left( X - E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\\right\\rbrack\n$$\n\n来衡量随机变量 $X$ 的分散度,称为 $X$ 的方差 (variance),记为 $D\\left\\lbrack  X\\right\\rbrack$ .\n\nQ\n\n定义 随机变量 $X$ 的方差 $D\\left\\lbrack  X\\right\\rbrack$ 定义为\n\n$$\nD\\left\\lbrack  X\\right\\rbrack   = E\\left\\lbrack  {\\left( X - E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\\right\\rbrack  .\n$$\n\n考虑一个极端的情况. 如果 $X$ 是一个常数随机变量,那么就有 $D\\left\\lbrack  X\\right\\rbrack   = 0$ . 这说明一个确定的量的分散度为零. 反之,如果 $D\\left\\lbrack  X\\right\\rbrack   = 0$ ,那么 $X$ 就是一个常数随机变量. 这说明分散度为零的量必是一个确定的量.\n\n下面推导一个更方便使用的方差公式. 事实上, 根据期望的线性性质,并注意到 $E\\left\\lbrack  X\\right\\rbrack$ 是一个常数,就有\n\n$$\nD\\left\\lbrack  X\\right\\rbrack   = E\\left\\lbrack  {{X}^{2} - {2XE}\\left\\lbrack  X\\right\\rbrack   + {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}}\\right\\rbrack\n$$\n\n$$\n= E\\left\\lbrack  {X}^{2}\\right\\rbrack   - {2E}\\left\\lbrack  {{XE}\\left\\lbrack  X\\right\\rbrack  }\\right\\rbrack   + E\\left\\lbrack  {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\\right\\rbrack\n$$\n\n$$\n= E\\left\\lbrack  {X}^{2}\\right\\rbrack   - 2{\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2} + {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\n$$\n\n$$\n= E\\left\\lbrack  {X}^{2}\\right\\rbrack   - {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}.\n$$\n\n---\n\n事件可以看成是一个随机变量:发生定义为 1 , 不发生定义为 0 . 这样, 随机性大小与分散度大小实际上是统一的.\n\n方差是 $X - E\\left\\lbrack  X\\right\\rbrack$ 平方之后的期望, 它与期望 $E\\left\\lbrack  X\\right\\rbrack$ 的尺度不同. 统计中经常使用标准差 $\\sqrt{D\\left\\lbrack  X\\right\\rbrack  }$ 来代替方差.\n\n---\n\n这样，就得到方差的如下计算公式:\n\n$$\nD\\left\\lbrack  X\\right\\rbrack   = E\\left\\lbrack  {X}^{2}\\right\\rbrack   - {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}.\n$$",
+      "markdown": "2. 从一个放有大小与质地相同的 5 个白球、4 个黑球的罐子中不放回地摸 3 个球, 用 $X$ 表示摸到的白球数. 求 $X$ 的期望.",
       "provenance": [
         {
           "source": "book",
           "start": 629,
-          "end": 684
+          "end": 629
         }
       ],
       "provenance_question": [
         {
           "source": "book",
           "start": 629,
-          "end": 684
+          "end": 629
         }
       ],
       "id": "x2-7-2-p722-2",
@@ -472,6 +472,29 @@
       ],
       "teacher_analysis": "",
       "analysis_provenance": []
+    },
+    {
+      "type": "prose",
+      "title": "",
+      "markdown": "通过前面的学习，我们不仅能够时刻感知无处不在的随机性， 还能够感知随机性的大小. 一般来说, 如果某件事发生的可能性很大或者很小, 它的随机性就相对较小. 例如, 抛掷一枚硬币, 正面和反面朝上的概率都是 $\\frac{1}{2}$ ,而掷一颗骰子得到 “ 6 ”与 “非 6 ”两个结果的概率则是 $\\frac{1}{6}$ 与 $\\frac{5}{6}$ . 相比之下,抛掷硬币的结果更不确定,所以随机性更大. 与之比较, 买彩票中奖的概率要小很多, 因此随机性更小. 人们经常把随机性很小 (概率接近 0 或 1 ) 的事件近似为确定的事件，即近似确定不发生或近似确定发生，此时，就模糊了确定性和随机性的界限，把“确定”当作是随机性非常小的代名词.\n\n期望大体上表示一个随机变量的“中间”态. 随机变量的取值虽不确定, 但总是分布在期望的两侧, 可能远也可能近. 通俗地说, 如果一个随机变量分布在期望两侧比较远的地方, 就说这个随机变量比较分散. 反过来, 如果一个随机变量分布在期望两侧比较近的地方, 就说这个随机变量比较集中.\n\n数学上用什么指标来衡量随机变量的分散度呢? 按照上面的分析,对随机变量 $X$ 而言,我们用 $X$ 与其期望的偏差的平方的期望, 即\n\n$$\nE\\left\\lbrack  {\\left( X - E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\\right\\rbrack\n$$\n\n来衡量随机变量 $X$ 的分散度,称为 $X$ 的方差 (variance),记为 $D\\left\\lbrack  X\\right\\rbrack$ .\n\nQ\n\n定义 随机变量 $X$ 的方差 $D\\left\\lbrack  X\\right\\rbrack$ 定义为\n\n$$\nD\\left\\lbrack  X\\right\\rbrack   = E\\left\\lbrack  {\\left( X - E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\\right\\rbrack  .\n$$\n\n考虑一个极端的情况. 如果 $X$ 是一个常数随机变量,那么就有 $D\\left\\lbrack  X\\right\\rbrack   = 0$ . 这说明一个确定的量的分散度为零. 反之,如果 $D\\left\\lbrack  X\\right\\rbrack   = 0$ ,那么 $X$ 就是一个常数随机变量. 这说明分散度为零的量必是一个确定的量.\n\n下面推导一个更方便使用的方差公式. 事实上, 根据期望的线性性质,并注意到 $E\\left\\lbrack  X\\right\\rbrack$ 是一个常数,就有\n\n$$\nD\\left\\lbrack  X\\right\\rbrack   = E\\left\\lbrack  {{X}^{2} - {2XE}\\left\\lbrack  X\\right\\rbrack   + {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}}\\right\\rbrack\n$$\n\n$$\n= E\\left\\lbrack  {X}^{2}\\right\\rbrack   - {2E}\\left\\lbrack  {{XE}\\left\\lbrack  X\\right\\rbrack  }\\right\\rbrack   + E\\left\\lbrack  {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\\right\\rbrack\n$$\n\n$$\n= E\\left\\lbrack  {X}^{2}\\right\\rbrack   - 2{\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2} + {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}\n$$\n\n$$\n= E\\left\\lbrack  {X}^{2}\\right\\rbrack   - {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}.\n$$\n\n---\n\n事件可以看成是一个随机变量:发生定义为 1 , 不发生定义为 0 . 这样, 随机性大小与分散度大小实际上是统一的.\n\n方差是 $X - E\\left\\lbrack  X\\right\\rbrack$ 平方之后的期望, 它与期望 $E\\left\\lbrack  X\\right\\rbrack$ 的尺度不同. 统计中经常使用标准差 $\\sqrt{D\\left\\lbrack  X\\right\\rbrack  }$ 来代替方差.\n\n---\n\n这样，就得到方差的如下计算公式:\n\n$$\nD\\left\\lbrack  X\\right\\rbrack   = E\\left\\lbrack  {X}^{2}\\right\\rbrack   - {\\left( E\\left\\lbrack  X\\right\\rbrack  \\right) }^{2}.\n$$",
+      "provenance": [
+        {
+          "source": "book",
+          "start": 631,
+          "end": 683
+        }
+      ],
+      "id": "x2-7-2-variance",
+      "emphases": [
+        {
+          "start": 712,
+          "end": 892,
+          "kind": "concept",
+          "title": "方差的定义",
+          "id": "x2-7-2-definition-variance",
+          "origin": "editorial-emphasis"
+        }
+      ]
     },
     {
       "type": "question",
@@ -514,7 +537,8 @@
           "start": 713,
           "end": 720
         }
-      ]
+      ],
+      "id": "x2-7-2-b20"
     },
     {
       "type": "heading",
@@ -526,7 +550,8 @@
           "start": 721,
           "end": 721
         }
-      ]
+      ],
+      "id": "x2-7-2-b21"
     },
     {
       "type": "prose",
@@ -538,7 +563,8 @@
           "start": 722,
           "end": 736
         }
-      ]
+      ],
+      "id": "x2-7-2-b22"
     },
     {
       "type": "question",
@@ -581,7 +607,8 @@
           "start": 777,
           "end": 777
         }
-      ]
+      ],
+      "id": "x2-7-2-b24"
     },
     {
       "type": "question",
@@ -655,7 +682,8 @@
           "start": 789,
           "end": 789
         }
-      ]
+      ],
+      "id": "x2-7-2-b27"
     },
     {
       "type": "heading",
@@ -667,7 +695,8 @@
           "start": 791,
           "end": 791
         }
-      ]
+      ],
+      "id": "x2-7-2-b28"
     },
     {
       "type": "question",
@@ -803,7 +832,8 @@
           "start": 811,
           "end": 811
         }
-      ]
+      ],
+      "id": "x2-7-2-b33"
     },
     {
       "type": "question",
@@ -939,7 +969,8 @@
           "start": 831,
           "end": 831
         }
-      ]
+      ],
+      "id": "x2-7-2-b38"
     },
     {
       "type": "heading",
@@ -951,7 +982,8 @@
           "start": 833,
           "end": 833
         }
-      ]
+      ],
+      "id": "x2-7-2-b39"
     },
     {
       "type": "prose",
@@ -969,11 +1001,12 @@
           "start": 302,
           "end": 783,
           "kind": "concept",
-          "title": "教材概念与条件",
+          "title": "随机商品的定价与风险",
           "id": "x2-7-2-definition-40-0",
           "origin": "editorial-emphasis"
         }
-      ]
+      ],
+      "id": "x2-7-2-b40"
     },
     {
       "type": "heading",
@@ -985,7 +1018,8 @@
           "start": 839,
           "end": 839
         }
-      ]
+      ],
+      "id": "x2-7-2-b41"
     },
     {
       "type": "prose",
@@ -997,7 +1031,8 @@
           "start": 840,
           "end": 850
         }
-      ]
+      ],
+      "id": "x2-7-2-b42"
     }
   ],
   "issues": [],

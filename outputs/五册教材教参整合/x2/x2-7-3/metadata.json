@@ -7,7 +7,7 @@
   "title": "常用分布",
   "section_json": "batch/sections/x2/x2-7-3.json",
   "output": "outputs/五册教材教参整合/x2/x2-7-3",
-  "fingerprint": "10c7406ee211bf971e3acaacace06ebce6cdb1ab573d6187c8ec3694c34aee0a",
+  "fingerprint": "4b9bcfa2d2ae3f406c5621a77ac7d8808ad49a98d3d840054f7f4983ca32b114",
   "status": "rendered",
   "questions": 19,
   "answers": 19,
@@ -162,7 +162,7 @@
   "artifact_hashes": {
     "teacher.html": "8a35ec9ba342c3c017182b29e9572949c608bd809dd6b81d63c97b23879b535a",
     "student.html": "9a5f6ee8010425dc170c4b84e46a9cb42859abe1319d4a72c6a52716303f9f1e",
-    "student.zip": "f329178524f701f00f4fcc70119a7d2dd67f421841ea3fc0cd7d88df84d38381",
+    "student.zip": "7ed29f02577d0ca02fa6aaec936c46adb2529b90e309861e50033ec1a57a1166",
     "content.json": "9aaf33d74613a47b1424557b7b9ee9db3413366e2cbdf414ec1dc8ade3c1ea0c",
     "teacher-guidance.json": "1116d12733e28a365bb28fc62599e52c0554a49d47a6a2c93490a419c49e5049"
   }

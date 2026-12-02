@@ -7,7 +7,7 @@
   "title": "导数的概念及意义",
   "section_json": "batch/sections/x2/x2-5-1.json",
   "output": "outputs/五册教材教参整合/x2/x2-5-1",
-  "fingerprint": "ed71816e60cb9b8ede1dd3413e6074b9c5c49a1d94aebbf40a30f2b9e8a8045d",
+  "fingerprint": "2aee37f3c55a04ffbc2c7dda46fb5ab41f2c352e2b3be5d111264ea3283cca4d",
   "status": "rendered",
   "questions": 20,
   "answers": 20,
@@ -146,7 +146,7 @@
   "artifact_hashes": {
     "teacher.html": "0d7e6c7be07695502168c6058f0aa136a52422d630eb74324a7e17cb0abd117c",
     "student.html": "3e09db79d71802f56902ccf1ee36f65bbdfc8f7f9c51621ccab9ae1aec153d06",
-    "student.zip": "efb2ed799adf696cbde4c31db459b1d9d33000fc96ba50892872fec1b7da341d",
+    "student.zip": "40c08cc664bf81ae2e6e3cef6f6227f44c25755bb79b846c78ddc194117386f2",
     "content.json": "af560c959f4103564ee4290e0130dd6079d48f6410a2bf4943f7035f83e837aa",
     "teacher-guidance.json": "e0932ce98312b62a11f51a2141fce1b63e4d60e1a973bcb25a49d122fa0c0bff"
   }

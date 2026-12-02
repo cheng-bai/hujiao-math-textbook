@@ -7,7 +7,7 @@
   "title": "乘法原理与加法原理",
   "section_json": "batch/sections/x2/x2-6-1.json",
   "output": "outputs/五册教材教参整合/x2/x2-6-1",
-  "fingerprint": "5ec22a3cfd10e9ed4febb0c7ee8172f93ead9d77e3e867005343a060ae3b2012",
+  "fingerprint": "a1d5e74a7fd932c6d1a25bdbb74cd0b4ad563e5d1d313c8f57f6f4e59a26f4b6",
   "status": "rendered",
   "questions": 20,
   "answers": 20,
@@ -141,7 +141,7 @@
   "artifact_hashes": {
     "teacher.html": "db9fe633592a8f95ddacfd9099c98ec23cbf01f5409d4547f7e4801d123797e5",
     "student.html": "d6688536667e4efc885e613c75d829c4391074ed906e8f5f143d114eafe02655",
-    "student.zip": "b0b8fab157aba3e215d6cb37f6322ec1d9dce6852807e13d4232ef49fce5428b",
+    "student.zip": "f210831bdd72031ec3f206e121dedf28b67c1a0fd621b4d5c5982970e0812dfa",
     "content.json": "a465b118fdaa4b8b399334e20ffe326be8b913ea7078dd46680ee0276032c7b0",
     "teacher-guidance.json": "ae53df1634471b2d2492b4f2e895fb54b60565cabe5bba1b80fade8fd18b26cc"
   }
