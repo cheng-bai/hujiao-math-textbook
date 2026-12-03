@@ -1,0 +1,211 @@
+:root {
+  --glisse-portal-css: ready;
+}
+
+body:has(> .glisse-portal:not([hidden])) {
+  background: var(--textbook-ground, #f3f5ee);
+}
+
+#glisse-portal {
+  width: min(100% - 80px, 1260px);
+  max-width: none;
+  margin: 0 auto;
+  padding: 0 0 52px;
+  color: var(--textbook-ink, #17362f);
+  font: 16px/1.6 var(--textbook-ui, system-ui, "PingFang SC", sans-serif);
+  --portal-bronze: #875638;
+}
+
+.glisse-portal[hidden], .glisse-portal [hidden] { display: none !important; }
+.glisse-portal :where(a, button, [tabindex]):focus-visible { outline: 2px solid var(--portal-bronze); outline-offset: 4px; }
+.glisse-portal :where(h1, h2, h3, h4, p, ul) { margin: 0; }
+.glisse-portal :where(ul) { padding: 0; list-style: none; }
+.glisse-portal :where(.portal-catalog, .portal-resources) { scroll-margin-top: 24px; }
+
+.portal-skip {
+  position: fixed;
+  z-index: 50;
+  inset: 12px auto auto 12px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--textbook-paper, #fbf9f3);
+  transform: translateY(calc(-100% - 20px));
+}
+
+.portal-skip:focus { transform: none; }
+
+.portal-masthead {
+  position: relative;
+  display: flex;
+  min-height: 74px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  border-bottom: 1px solid var(--textbook-line, #d6dfd6);
+}
+
+.portal-masthead-ink {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 91% 0%, #c9e0d261 0%, transparent 63%);
+  pointer-events: none;
+}
+
+.portal-brand { position: relative; display: flex; align-items: center; gap: 12px; }
+.portal-brand-mark { display: grid; place-items: center; width: 39px; height: 39px; border-radius: 11px; background: #173f35; color: #f5f2e6; }
+.portal-brand strong { display: block; line-height: 1.4; font-size: 17px; font-weight: 675; letter-spacing: .045em; white-space: nowrap; }
+.portal-brand div > span { display: block; font-size: 12px; color: var(--textbook-muted, #53665e); letter-spacing: .07em; white-space: nowrap; }
+
+.portal-navigation-glass { border-radius: 100px; }
+.portal-navigation { display: flex; align-items: center; gap: 2px; padding: 4px; }
+.portal-navigation a { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 35px; padding: 0 13px; border-radius: 100px; font-size: 13px; font-weight: 575; text-decoration: none; white-space: nowrap; }
+.portal-navigation a:hover { background: #17645215; }
+.portal-navigation a svg { width: 13px; height: 13px; }
+
+.portal-hero {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  min-height: 322px;
+  margin: 26px 0 18px;
+  overflow: hidden;
+  border: 1px solid #cfddcf;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at 102% 100%, #d5e7d8 0%, transparent 81%), linear-gradient(125deg, #fbf9ef 2%, #e6eee0 100%);
+}
+
+.portal-hero-copy { display: flex; flex-direction: column; justify-content: center; align-items: start; padding: 30px clamp(27px, 4.1vw, 61px); }
+.portal-kicker { display: inline-flex; align-items: center; gap: 9px; color: var(--portal-bronze); font-size: 12px; font-weight: 670; letter-spacing: .12em; }
+.portal-kicker::before { content: ""; display: inline-block; width: 18px; height: 1px; background: currentColor; }
+
+.portal-hero h1 {
+  margin: 12px 0 15px;
+  color: #143b30;
+  font: 650 clamp(42px, 5vw, 72px)/1.08 var(--textbook-title, "Songti SC", STSong, serif);
+  letter-spacing: .025em;
+}
+
+.portal-hero-description { max-width: 33em; color: var(--textbook-muted, #53665e); font-size: clamp(14px, 1.35vw, 17px); }
+.portal-hero-count { display: flex; align-items: baseline; gap: 6px; margin-top: 21px; color: var(--textbook-muted, #53665e); font-size: 13px; white-space: pre; }
+.portal-hero-count strong { font: 600 20px/1 Georgia, serif; font-variant-numeric: lining-nums tabular-nums; color: var(--textbook-ink, #17362f); }
+.portal-hero-count span { margin-inline: 5px; color: var(--portal-bronze); }
+.portal-plate { display: block; width: 100%; min-width: 0; height: 100%; border-left: 1px solid #183d34; }
+
+.portal-feature {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-height: 83px;
+  padding: 12px 17px;
+  border: 1px solid var(--textbook-line, #d6dfd6);
+  border-radius: 13px;
+  background: var(--textbook-paper, #fbf9f3);
+}
+
+.portal-feature-number { display: grid; flex: 0 0 56px; place-items: center; height: 53px; border-radius: 9px; background: #efe9db; color: #72472c; font: italic 26px/1 Georgia, serif; }
+.portal-feature-body { flex: 1; min-width: 0; }
+.portal-feature-body p { color: var(--textbook-muted, #53665e); font-size: 12px; font-weight: 540; }
+.portal-feature-body p span { margin: 0 2px; }
+.portal-feature-body h2 { margin-top: 2px; font: 650 clamp(18px, 2vw, 24px)/1.32 var(--textbook-title, "Songti SC", STSong, serif); }
+.portal-feature-links { display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 8px; }
+.portal-feature-links a { display: inline-flex; min-height: 39px; align-items: center; gap: 11px; padding: 6px 14px; border: 1px solid #bbcec1; border-radius: 8px; color: #185546; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.portal-feature-links a:hover { background: #e7efe5; }
+.portal-feature-links .portal-feature-teacher { border-color: #175243; background: #175243; color: #fffdf6; }
+.portal-feature-links .portal-feature-teacher:hover { background: #103e34; }
+
+.portal-catalog { margin-top: 32px; }
+.portal-section-heading { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 14px; }
+.portal-section-heading h2 { margin-top: 5px; font: 650 clamp(27px, 2.7vw, 38px)/1.1 var(--textbook-title, "Songti SC", STSong, serif); letter-spacing: .035em; }
+.portal-search { position: relative; width: min(100%, 320px); align-self: end; }
+.portal-search-ink { position: absolute; inset: -9px -4px; border-radius: 50%; background: radial-gradient(ellipse at 62% 40%, #cadfca 0, transparent 74%); pointer-events: none; }
+.portal-search .lg-input { width: 100%; }
+
+.portal-shelf { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.portal-shelf button {
+  position: relative;
+  display: grid;
+  gap: 3px;
+  align-content: start;
+  justify-items: start;
+  min-width: 0;
+  min-height: 106px;
+  padding: 11px 16px 11px 20px;
+  border: 1px solid var(--textbook-line, #d6dfd6);
+  border-radius: 10px;
+  background: var(--textbook-paper, #fbf9f3);
+  color: var(--textbook-ink, #17362f);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.portal-shelf button::before { content: ""; position: absolute; inset: 10px auto 10px 7px; width: 2px; border-radius: 3px; background: #cfddd1; }
+.portal-shelf button:hover { border-color: #92b3a0; }
+.portal-shelf button[aria-selected="true"] { border-color: #91b2a0; background: #e5eee3; }
+.portal-shelf button[aria-selected="true"]::before { background: #286a55; }
+.portal-shelf-number { color: var(--portal-bronze); font: italic 16px/1.2 Georgia, serif; }
+.portal-shelf button strong { font: 650 clamp(16px, 1.62vw, 21px)/1.25 var(--textbook-title, "Songti SC", STSong, serif); }
+.portal-shelf button small { color: var(--textbook-muted, #53665e); font-size: 12px; }
+
+.portal-book-panel { margin-top: 11px; padding: 18px clamp(18px, 2.5vw, 34px) 24px; border: 1px solid var(--textbook-line, #d6dfd6); border-radius: 13px; background: var(--textbook-paper, #fbf9f3); }
+.portal-book-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px 18px; padding-bottom: 14px; border-bottom: 1px solid var(--textbook-line, #d6dfd6); }
+.portal-book-heading h3 { font: 650 25px/1.22 var(--textbook-title, "Songti SC", STSong, serif); }
+.portal-book-heading p { margin-top: 4px; color: var(--textbook-muted, #53665e); font-size: 13px; }
+.portal-book-route { display: inline-flex; align-items: center; gap: 5px; color: var(--textbook-accent, #176452); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.portal-book-route:hover { text-decoration-thickness: 2px; }
+
+.portal-chapters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 18px clamp(20px, 4.6vw, 64px); padding-top: 18px; }
+.portal-chapter h4 { display: flex; align-items: baseline; gap: 9px; padding-bottom: 6px; border-bottom: 1px solid #bdcdc2; font-size: 16px; font-weight: 675; }
+.portal-chapter h4 > span { flex: none; color: var(--portal-bronze); font-size: 12px; font-weight: 650; }
+.portal-chapter li + li { border-top: 1px solid #e3e8dc; }
+.portal-section-link, .portal-section-unavailable { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 3px; color: #2a453c; font-size: 14px; text-decoration: none; }
+.portal-section-unavailable { color: var(--textbook-muted, #53665e); }
+.portal-section-link small { margin-inline-start: 4px; color: var(--textbook-muted, #53665e); font-size: 11px; white-space: nowrap; }
+.portal-section-link svg, .portal-result-link svg, .portal-resources a svg { flex: none; color: #477964; }
+.portal-section-link:hover, .portal-result-link:hover { background: #e9efe5; }
+.portal-section-link:hover > span, .portal-result-link:hover strong { text-decoration: underline; }
+
+.portal-search-results { border: 1px solid var(--textbook-line, #d6dfd6); border-radius: 13px; background: var(--textbook-paper, #fbf9f3); }
+.portal-search-count { padding: 13px 18px; color: var(--textbook-muted, #53665e); font-size: 13px; }
+.portal-search-results li { border-top: 1px solid #e3e8dc; }
+.portal-result-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 18px; text-decoration: none; }
+.portal-result-link strong { display: block; font-size: 15px; font-weight: 630; }
+.portal-result-link small { display: block; color: var(--textbook-muted, #53665e); font-size: 12px; }
+
+.portal-resources { margin-top: 32px; }
+.portal-resources ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--textbook-line, #d6dfd6); border-radius: 13px; background: var(--textbook-paper, #fbf9f3); }
+.portal-resources li + li { border-left: 1px solid var(--textbook-line, #d6dfd6); }
+.portal-resources a { display: flex; justify-content: space-between; align-items: center; gap: 7px; height: 100%; padding: 12px 14px; border-radius: 9px; text-decoration: none; }
+.portal-resources a:hover { background: #e9efe5; }
+.portal-resources strong { display: block; font-size: 15px; font-weight: 640; }
+.portal-resources small { display: block; color: var(--textbook-muted, #53665e); font-size: 12px; }
+
+.portal-footnotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 44px; margin-top: 28px; padding: 19px 0 0; border-top: 1px solid var(--textbook-line, #d6dfd6); color: var(--textbook-muted, #53665e); font-size: 12px; }
+.portal-footnotes h2 { margin-bottom: 4px; color: var(--textbook-ink, #17362f); font-size: 14px; font-weight: 650; }
+.portal-footnotes p { margin-bottom: 5px; }
+.portal-footnotes time { overflow-wrap: anywhere; }
+.portal-footlinks { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--textbook-accent, #176452); }
+
+@media (max-width: 900px) {
+  #glisse-portal { width: calc(100% - 48px); }
+  .portal-hero { min-height: 292px; }
+  .portal-hero-copy { padding-inline: 22px; }
+  .portal-shelf button { padding-inline: 16px 8px; }
+}
+
+@media (max-width: 700px) {
+  #glisse-portal { width: calc(100% - 32px); }
+  .portal-masthead { flex-wrap: wrap; gap: 10px; padding-block: 10px; }
+  .portal-navigation a { padding-inline: 8px; }
+  .portal-hero { grid-template-columns: minmax(0, 1fr); margin-top: 16px; }
+  .portal-hero-copy { padding: 24px 20px; }
+  .portal-plate { max-height: 170px; border-left: none; }
+  .portal-feature { flex-wrap: wrap; gap: 10px; }
+  .portal-feature-links { width: 100%; }
+  .portal-shelf { grid-template-columns: repeat(auto-fit, minmax(136px, 1fr)); }
+  .portal-shelf button { min-height: 80px; }
+  .portal-book-heading { align-items: start; flex-wrap: wrap; }
+  .portal-chapters, .portal-footnotes { grid-template-columns: minmax(0, 1fr); }
+  .portal-resources ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .portal-resources li:nth-child(odd) { border-left: none; }
+  .portal-resources li:nth-child(n+3) { border-top: 1px solid var(--textbook-line, #d6dfd6); }
+}

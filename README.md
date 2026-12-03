@@ -124,6 +124,8 @@ python scripts/batch_validate.py --section batch/sections/x1/x1-2-3.json --force
 
 仓库包含可手动触发的 GitHub Pages 工作流。仓库管理员先在 Settings → Pages 中选择 GitHub Actions，再在 Actions 中运行 **Deploy Pages**。无需开启 Pages 也可下载后本地使用。
 
+Pages 在静态部署副本上应用 Glisse 五册总目录、必修第一册目录和该册师生阅读页的双层侧栏。可在其他静态服务器使用同样的增强：先按上文复制站点文件到新目录，以 Node.js 24 和 Python 3.10+ 运行 `npm ci --prefix tools/glisse --ignore-scripts --no-audit --no-fund`、`python3 tools/glisse/build.py <部署目录>`，最后运行 `python3 scripts/check_release.py --site-root <部署目录>`。不改教材正文、锚点或独立学生 ZIP；增强脚本不可用时仍可使用原目录。
+
 ## 验证与许可说明
 
 `docs/发布验收说明.md` 记录本次发布测试及限制。旧 `validation.json`、`batch/reviews/` 等记录是历史依据，不表示所有题目重新数学审定，也不表示适用于任意修改后的版本。

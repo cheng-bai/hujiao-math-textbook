@@ -1,0 +1,13 @@
+{
+  "name": "hujiao-glisse",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "glisse": "1.0.2",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -16,12 +16,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --prefix tools/glisse --ignore-scripts --no-audit --no-fund
       - run: |
           mkdir _site
           cp index.html _site/
           cp -R outputs _site/
           mkdir -p _site/batch
           cp -R batch/reviews _site/batch/
+          python3 tools/glisse/build.py _site
           python3 scripts/check_release.py --site-root _site
       - uses: actions/upload-pages-artifact@v3
         with:

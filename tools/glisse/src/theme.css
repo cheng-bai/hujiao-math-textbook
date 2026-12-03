@@ -1,0 +1,20 @@
+:root {
+  --textbook-ink: #17362f;
+  --textbook-accent: #176452;
+  --textbook-muted: #53665e;
+  --textbook-paper: #fbf9f3;
+  --textbook-ground: #f3f5ee;
+  --textbook-line: #d6dfd6;
+  --textbook-ribbon: #e3efe6;
+  --textbook-bronze: #875638;
+  --textbook-ui: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --textbook-title: "Songti SC", STSong, "Noto Serif CJK SC", serif;
+}
+
+:where(.glisse-portal, #glisse-reader-toolbar, #glisse-reader-index, .glisse-volume) {
+  --lg-foreground: var(--textbook-ink);
+  --lg-muted: var(--textbook-muted);
+  --lg-fill: var(--textbook-accent);
+  --lg-ring: var(--textbook-accent);
+  --lg-press-stretch: none;
+}
