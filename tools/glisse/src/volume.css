@@ -1,5 +1,3 @@
-:root { --glisse-volume-css: ready; }
-
 body:has(> .glisse-volume:not([hidden])) { background: var(--textbook-ground); }
 
 #glisse-volume {

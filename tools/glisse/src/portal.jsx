@@ -1,67 +1,5 @@
-import React, { useLayoutEffect, useRef, useState } from "react";
-import { createRoot } from "react-dom/client";
+import React, { useEffect, useRef, useState } from "react";
 import { Glass, SearchField } from "glisse";
-
-const text = (element) => element?.textContent.trim() ?? "";
-const ownText = (element) => Array.from(element?.childNodes ?? [])
-  .filter((node) => node.nodeType === Node.TEXT_NODE)
-  .map((node) => node.textContent).join("").trim();
-
-function readLink(element, label = ownText(element)) {
-  if (!element) return null;
-  return {
-    href: element.getAttribute("href"),
-    title: element.getAttribute("title") ?? undefined,
-    target: element.getAttribute("target") ?? undefined,
-    rel: element.getAttribute("rel") ?? undefined,
-    download: element.getAttribute("download") ?? undefined,
-    label,
-    note: text(element.querySelector(":scope > small")),
-  };
-}
-
-function readCatalog(original) {
-  const books = [...original.querySelectorAll(".book-list > details.book")].map((book) => {
-    const name = book.querySelector(".book-name");
-    return {
-      number: text(book.querySelector(".book-number")),
-      name: ownText(name),
-      meta: text(name?.querySelector("small")),
-      link: readLink(book.querySelector(".book-actions a")),
-      chapters: [...book.querySelectorAll(".chapters > .chapter")].map((chapter) => ({
-        title: text(chapter.querySelector("h3")),
-        entries: [...chapter.querySelectorAll("ul > li")].map((entry) => ({
-          label: text(entry),
-          link: readLink(entry.querySelector("a")),
-          optional: Boolean(entry.querySelector(".pilot-link")),
-        })),
-      })),
-    };
-  });
-  const resources = [...original.querySelectorAll(".tools a[href]")].map((link) => ({
-    ...readLink(link, text(link.querySelector("strong"))),
-    detail: text(link.querySelector("small")),
-  }));
-  const notes = [...original.querySelectorAll(".foot > div")].map((group) => ({
-    title: text(group.querySelector("strong")),
-    paragraphs: [...group.querySelectorAll("p")].map((paragraph) => {
-      const time = paragraph.querySelector("time");
-      return time ? { label: ownText(paragraph), time: text(time) } : { label: text(paragraph) };
-    }),
-    links: [...group.querySelectorAll("a[href]")].map((link) => readLink(link, text(link))),
-  }));
-  const entries = books.flatMap((book) => book.chapters.flatMap((chapter) =>
-    chapter.entries.map((entry) => ({ ...entry, book: book.name, chapter: chapter.title }))));
-  return {
-    books,
-    resources,
-    notes,
-    entries,
-    chapterCount: books.reduce((total, book) => total + book.chapters.length, 0),
-    nodeCount: entries.filter((entry) => !entry.optional).length,
-    featured: entries.find((entry) => /(?:^|\/)x2-7-2\/teacher\.html$/.test(entry.link?.href ?? "")),
-  };
-}
 
 function Arrow({ diagonal = false }) {
   return (
@@ -179,9 +117,9 @@ function FeaturedLesson({ entry }) {
   );
 }
 
-function BookPanel({ book, selected }) {
+function BookPanel({ book, selected, interactive }) {
   return (
-    <section className="portal-book-panel" role="tabpanel" id={`portal-book-${book.number}`} aria-labelledby={`portal-tab-${book.number}`} hidden={!selected} tabIndex={0}>
+    <section className="portal-book-panel" role={interactive ? "tabpanel" : undefined} id={`portal-book-${book.number}`} aria-labelledby={`portal-tab-${book.number}`} hidden={!selected} tabIndex={interactive ? 0 : undefined}>
       <div className="portal-book-heading">
         <div><h3>{book.name}</h3><p>节名打开教师版，学生版与离线包见整册目录。</p></div>
         {book.link && <CatalogLink link={book.link} className="portal-book-route">打开整册目录 <Arrow diagonal /></CatalogLink>}
@@ -216,7 +154,9 @@ const normalize = (value) => value.normalize("NFKC").toLowerCase();
 function LibraryCatalog({ books, entries }) {
   const [selected, setSelected] = useState(0);
   const [query, setQuery] = useState("");
+  const [interactive, setInteractive] = useState(false);
   const tabList = useRef(null);
+  useEffect(() => setInteractive(true), []);
   const terms = normalize(query).trim().split(/\s+/).filter(Boolean);
   const searching = terms.length > 0;
   const matches = searching ? entries.filter((entry) => {
@@ -226,6 +166,7 @@ function LibraryCatalog({ books, entries }) {
   }) : [];
 
   function switchTab(event) {
+    if (!interactive) return;
     let next;
     if (event.key === "ArrowRight") next = (selected + 1) % books.length;
     else if (event.key === "ArrowLeft") next = (selected + books.length - 1) % books.length;
@@ -266,16 +207,20 @@ function LibraryCatalog({ books, entries }) {
         </ul>}
       </div>
       <div hidden={searching}>
-        <div className="portal-shelf" role="tablist" aria-label="切换册次" ref={tabList} onKeyDown={switchTab}>
+        <div className="portal-shelf" role={interactive ? "tablist" : "group"} aria-label="切换册次" ref={tabList} onKeyDown={switchTab}>
           {books.map((book, index) => (
-            <button type="button" role="tab" key={book.number} id={`portal-tab-${book.number}`} aria-controls={`portal-book-${book.number}`} aria-selected={index === selected} tabIndex={index === selected ? 0 : -1} onClick={() => setSelected(index)}>
+            <a href={book.link.href} role={interactive ? "tab" : undefined} key={book.number} id={`portal-tab-${book.number}`} aria-controls={interactive ? `portal-book-${book.number}` : undefined} aria-selected={interactive ? index === selected : undefined} data-selected={index === selected} tabIndex={interactive && index !== selected ? -1 : undefined} onClick={(event) => {
+              if (!interactive || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+              event.preventDefault();
+              setSelected(index);
+            }}>
               <span className="portal-shelf-number" aria-hidden="true">{book.number}</span>
               <strong>{book.name}</strong>
               <small>{book.meta}</small>
-            </button>
+            </a>
           ))}
         </div>
-        {books.map((book, index) => <BookPanel key={book.number} book={book} selected={index === selected} />)}
+        {books.map((book, index) => <BookPanel key={book.number} book={book} selected={index === selected} interactive={interactive} />)}
       </div>
     </section>
   );
@@ -309,8 +254,10 @@ function ResourceShelf({ resources, notes }) {
   );
 }
 
-function Portal({ catalog, ready }) {
-  useLayoutEffect(ready, [ready]);
+export default function Portal({ catalog }) {
+  const entries = catalog.books.flatMap((book) => book.chapters.flatMap((chapter) =>
+    chapter.entries.map((entry) => ({ ...entry, book: book.name, chapter: chapter.title }))));
+  const featured = entries.find((entry) => /(?:^|\/)x2-7-2\/teacher\.html$/.test(entry.link?.href ?? ""));
   return (
     <>
       <a className="portal-skip" href="#glisse-catalog">跳到五册目录</a>
@@ -324,44 +271,9 @@ function Portal({ catalog, ready }) {
         </div>
         <LibraryIllustration />
       </section>
-      <FeaturedLesson entry={catalog.featured} />
-      <LibraryCatalog books={catalog.books} entries={catalog.entries} />
+      <FeaturedLesson entry={featured} />
+      <LibraryCatalog books={catalog.books} entries={entries} />
       <ResourceShelf resources={catalog.resources} notes={catalog.notes} />
     </>
   );
-}
-
-function mountPortal() {
-  const original = document.querySelector("body > main");
-  if (!original || document.getElementById("glisse-portal")) return;
-  if (getComputedStyle(document.documentElement).getPropertyValue("--glisse-portal-css").trim() !== "ready") return;
-  const catalog = readCatalog(original);
-  if (!catalog.books.length || !catalog.entries.length) return;
-
-  const container = document.createElement("main");
-  container.id = "glisse-portal";
-  container.className = "glisse-portal";
-  container.dataset.theme = "light";
-  container.tabIndex = -1;
-  container.hidden = true;
-  original.before(container);
-
-  const ready = () => {
-    const hadFocus = original.contains(document.activeElement);
-    original.setAttribute("data-portal-fallback", "");
-    const printStyle = document.createElement("style");
-    printStyle.media = "print";
-    printStyle.textContent = '#glisse-portal{display:none!important}html[data-access-state="granted"] main[data-portal-fallback]{display:block!important}';
-    document.head.append(printStyle);
-    original.hidden = true;
-    container.hidden = false;
-    if (hadFocus) container.focus({ preventScroll: true });
-  };
-  createRoot(container).render(<Portal catalog={catalog} ready={ready} />);
-}
-
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", mountPortal, { once: true });
-} else {
-  mountPortal();
 }

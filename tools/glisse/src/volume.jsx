@@ -1,9 +1,7 @@
-import React, { useLayoutEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { flushSync } from "react-dom";
-import { createRoot } from "react-dom/client";
 import { Glass, SearchField } from "glisse";
 
-const text = (element) => element?.textContent.trim() ?? "";
 const normalize = (value) => value.normalize("NFKC").trim().toLowerCase();
 const linkKinds = { "教师阅读": "teacher", "学生预览": "student", "学生包": "download" };
 const icons = {
@@ -14,45 +12,6 @@ const icons = {
 
 function Icon({ name }) {
   return <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round"><path d={icons[name]} /></svg>;
-}
-
-function readLink(element) {
-  const attributes = ["href", "rel", "target", "title", "download"];
-  return { label: text(element), attributes: Object.fromEntries(attributes.filter((attribute) => element.hasAttribute(attribute)).map((attribute) => [attribute, element.getAttribute(attribute)])) };
-}
-
-function readVolume(original) {
-  const name = text(original.querySelector("h1"));
-  const chapters = [...original.querySelectorAll(":scope > section")].map((section) => {
-    const heading = text(section.querySelector("h2"));
-    const [, number, title] = heading.match(/^第(\d+)章\s*(.+)$/) ?? [];
-    return {
-      number, title, id: `volume-chapter-${number}`,
-      entries: [...section.querySelectorAll(":scope > .row")].map((row) => {
-        const links = [...row.querySelectorAll("a[href]")].map(readLink);
-        const key = links[0]?.attributes.href;
-        const index = key?.match(/(?:^|\/)[a-z]+\d+-(\d+)-(\d+)\//i);
-        const sectionNumber = index ? `${index[1]}.${index[2]}` : "";
-        const label = text(row.querySelector(".title"));
-        return {
-          key, label, links, sectionNumber,
-          status: text(row.querySelector(".status")),
-          review: text(row.querySelector("small")),
-          searchKey: normalize(`${heading} ${sectionNumber} ${label}`),
-        };
-      }),
-    };
-  });
-  const links = [...original.querySelectorAll(":scope > p a[href]")].map(readLink);
-  const entries = chapters.flatMap((chapter) => chapter.entries);
-  if (!name || !links.length || !chapters.length || chapters.some((chapter) => !chapter.number || !chapter.entries.length)
-      || entries.some((entry) => !entry.key || !entry.label)
-      || entries.length !== new Set(entries.map((entry) => entry.key)).size
-      || original.querySelectorAll("a[href]").length !== links.length + entries.reduce((sum, entry) => sum + entry.links.length, 0)) return null;
-  const first = entries[0];
-  const commonReview = entries.every((entry) => entry.status === first.status && entry.review === first.review)
-    ? [first.status, first.review].filter(Boolean).join(" · ") : "";
-  return { name, chapters, links, commonReview, count: entries.length, metrics: text(original.querySelector(".metrics")), notice: text(original.querySelector(".notice")) };
 }
 
 function Chapter({ chapter, showReview }) {
@@ -87,9 +46,8 @@ function Chapter({ chapter, showReview }) {
   );
 }
 
-function Volume({ volume, ready }) {
+export default function Volume({ volume }) {
   const [query, setQuery] = useState("");
-  useLayoutEffect(ready, [ready]);
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   const searching = terms.length > 0;
   const chapters = searching ? volume.chapters.map((chapter) => ({
@@ -97,6 +55,17 @@ function Volume({ volume, ready }) {
   })).filter((chapter) => chapter.entries.length) : volume.chapters;
   const matches = chapters.reduce((sum, chapter) => sum + chapter.entries.length, 0);
   const [parent, ...resources] = volume.links;
+
+  useEffect(() => {
+    const revealChapter = () => {
+      if (/^#volume-chapter-\d+$/.test(location.hash)) {
+        document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
+      }
+    };
+    window.addEventListener("site-access-granted", revealChapter);
+    if (document.documentElement.dataset.accessState === "granted") revealChapter();
+    return () => window.removeEventListener("site-access-granted", revealChapter);
+  }, []);
 
   function jumpChapter(event) {
     if (searching && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
@@ -152,49 +121,4 @@ function Volume({ volume, ready }) {
       </div>
     </>
   );
-}
-
-function mountVolume() {
-  const original = document.querySelector("body > main");
-  if (!original || document.getElementById("glisse-volume")) return;
-  if (getComputedStyle(document.documentElement).getPropertyValue("--glisse-volume-css").trim() !== "ready") return;
-  const volume = readVolume(original);
-  if (!volume) return;
-
-  const container = document.createElement("main");
-  container.id = "glisse-volume";
-  container.className = "glisse-volume";
-  container.dataset.theme = "light";
-  container.tabIndex = -1;
-  container.hidden = true;
-  original.before(container);
-
-  function revealHash() {
-    requestAnimationFrame(() => {
-      const target = document.getElementById(location.hash.slice(1));
-      if (target && container.contains(target)) target.scrollIntoView();
-    });
-  }
-
-  function ready() {
-    const hadFocus = original.contains(document.activeElement);
-    const printStyle = document.createElement("style");
-    printStyle.media = "print";
-    printStyle.textContent = '#glisse-volume{display:none!important}html[data-access-state="granted"] main[data-volume-fallback]{display:block!important}';
-    document.head.append(printStyle);
-    original.setAttribute("data-volume-fallback", "");
-    original.hidden = true;
-    container.hidden = false;
-    if (hadFocus) container.focus({ preventScroll: true });
-    revealHash();
-    window.addEventListener("site-access-granted", revealHash);
-  }
-
-  createRoot(container).render(<Volume volume={volume} ready={ready} />);
-}
-
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", mountVolume, { once: true });
-} else {
-  mountVolume();
 }

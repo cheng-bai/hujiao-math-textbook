@@ -124,7 +124,9 @@ python scripts/batch_validate.py --section batch/sections/x1/x1-2-3.json --force
 
 仓库包含可手动触发的 GitHub Pages 工作流。仓库管理员先在 Settings → Pages 中选择 GitHub Actions，再在 Actions 中运行 **Deploy Pages**。无需开启 Pages 也可下载后本地使用。
 
-Pages 在静态部署副本上应用 Glisse 五册总目录、必修第一册目录和该册师生阅读页的双层侧栏。可在其他静态服务器使用同样的增强：先按上文复制站点文件到新目录，以 Node.js 24 和 Python 3.10+ 运行 `npm ci --prefix tools/glisse --ignore-scripts --no-audit --no-fund`、`python3 tools/glisse/build.py <部署目录>`，最后运行 `python3 scripts/check_release.py --site-root <部署目录>`。不改教材正文、锚点或独立学生 ZIP；增强脚本不可用时仍可使用原目录。
+Pages 在静态部署副本上预渲染 Glisse 总目录和五册分册目录，并为每节师生阅读页生成「本节目录／本册章节」双层侧栏。目录首屏不等待浏览器脚本替换原样式；增强脚本不可用时，仍可使用目录链接和原生折叠。教材正文、锚点和独立学生 ZIP 不变。
+
+也可部署到其他静态服务器：按上文复制站点文件到新目录，使用 Node.js 24 和 Python 3.12，运行 `npm ci --prefix tools/glisse --ignore-scripts --no-audit --no-fund`、`python3 -m pip install beautifulsoup4==4.15.0`、`python3 tools/glisse/build.py <部署目录>`，再运行 `python3 scripts/check_release.py --site-root <部署目录>` 核对引用。
 
 ## 验证与许可说明
 
