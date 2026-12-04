@@ -11,7 +11,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 from project_paths import launch_browser
-from test_print import choose, unlock_access
+from test_print import choose
 from batch_validate import formula_count, rendered_source_formula_count
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,23 +55,19 @@ class ReaderExperienceTests(unittest.TestCase):
 
     def ready(self, url):
         self.page.goto(url)
-        unlock_access(self.page)
         self.page.wait_for_function('document.documentElement.dataset.math !== undefined')
         self.page.locator('.toolbar').wait_for(state='visible')
         self.assertEqual(self.page.evaluate('window.__mathErrors'), [])
 
-    def test_gate_password_and_previous_session(self):
-        self.page.add_init_script("sessionStorage.setItem('hujiao.textbook.reading.gate.v1', 'granted')")
-        self.page.goto(self.base + 'bx1/bx1-1-1/teacher.html')
-        self.assertTrue(self.page.locator('#access-form').is_visible())
-        self.page.locator('#access-passphrase').fill('incorrect')
-        self.page.locator('#access-form button[type="submit"]').click()
-        self.assertEqual(self.page.locator('#access-passphrase').get_attribute('aria-invalid'), 'true')
-        self.assertTrue(self.page.locator('#access-form').is_visible())
-        unlock_access(self.page)
-        self.assertEqual(self.page.evaluate('document.documentElement.dataset.accessState'), 'granted')
-        self.page.goto(self.base + 'bx1/bx1-1-1/student.html')
-        self.assertEqual(self.page.evaluate('document.documentElement.dataset.accessState'), 'granted')
+    def test_fresh_session_opens_reader_and_reveals_anchor(self):
+        self.page.set_viewport_size({'width':1440, 'height':900})
+        anchor = 'x2-7-2-definition-3-1'
+        for edition in ['teacher', 'student']:
+            self.ready(self.base + f'x2/x2-7-2/{edition}.html#{anchor}')
+            self.assertEqual(self.page.locator('#access-form,.site-lock-action').count(), 0)
+            self.assertEqual(self.page.locator('[data-mode]').first.get_attribute('data-mode'), edition)
+            self.page.locator(f'#{anchor}').first.wait_for(state='visible')
+            self.assertEqual(self.page.locator(f'#{anchor}:focus').count(), 1)
 
     def test_guidance_index_and_print(self):
         for section in ['bx3/bx3-11-4', 'x1/x1-2-2', 'bx1/bx1-4-3']:
@@ -92,14 +88,14 @@ class ReaderExperienceTests(unittest.TestCase):
                 choose(self.page, 'questions', notes=True)
                 self.assertEqual(self.page.locator('#print-output .teacher').count(), 0)
 
-    def test_mobile_menu_density_and_lock(self):
+    def test_mobile_menu_and_density(self):
         self.ready(self.base + 'bx3/bx3-11-4/teacher.html')
         for width in [320, 390, 720]:
             self.page.set_viewport_size({'width':width, 'height':844})
             self.assertLessEqual(self.page.locator('.toolbar').bounding_box()['height'], 62)
             self.assertFalse(self.page.locator('#density-toggle').is_visible())
             self.page.locator('.reader-more summary').click()
-            self.assertTrue(self.page.locator('.site-lock-action').is_visible())
+            self.assertTrue(self.page.locator('#density-toggle').is_visible())
             self.page.keyboard.press('Escape')
             self.assertTrue(self.page.locator('.reader-more summary').evaluate('(el)=>el===document.activeElement'))
         self.page.locator('.reader-more summary').click()
@@ -107,10 +103,6 @@ class ReaderExperienceTests(unittest.TestCase):
         self.ready(self.base + 'x1/x1-2-2/student.html')
         self.assertEqual(self.page.locator('body.spacious').count(), 1)
         self.assertEqual(self.page.locator('.teacher-only,.teacher-guidance-source,.answer').count(), 0)
-        self.page.locator('.reader-more summary').click()
-        self.page.locator('.site-lock-action').click()
-        self.assertTrue(self.page.locator('#access-form').is_visible())
-        unlock_access(self.page)
         self.page.set_viewport_size({'width':1440, 'height':900})
         self.assertTrue(self.page.locator('#density-toggle').is_visible())
 
@@ -161,8 +153,8 @@ class ReaderExperienceTests(unittest.TestCase):
                 archive.extractall(directory)
             self.ready((Path(directory) / 'student.html').as_uri())
             self.assertEqual(self.page.locator('.teacher-only,.answer').count(), 0)
-            refs = self.page.locator('link[href^="book.css?v="],script[src^="book.js?v="],script[src^="site-access.js?v="]')
-            self.assertEqual(refs.count(), 3)
+            refs = self.page.locator('link[href^="book.css?v="],script[src^="book.js?v="]')
+            self.assertEqual(refs.count(), 2)
             for ref in refs.all():
                 self.assertIn('?v=', ref.get_attribute('href') or ref.get_attribute('src'))
             self.assertEqual(self.page.evaluate('getComputedStyle(document.body).fontSize'), '16px')

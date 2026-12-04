@@ -16,7 +16,6 @@ import traceback
 import zipfile
 from pathlib import Path
 from markdown_it import MarkdownIt
-from site_access import access_head, install_assets, NAMES as ACCESS_NAMES
 from example_guidance import prepare_example_guidance
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -121,7 +120,6 @@ def visual_files(data, student):
 def shared_assets(book_id):
     dest = OUTPUT / safe(book_id) / '_shared'
     dest.mkdir(parents=True, exist_ok=True)
-    install_assets(dest)
     for name in ['book.css', 'book.js', 'teacher-highlights.css', 'teacher-highlights.js']:
         source, target = ROOT / 'scripts' / name, dest / name
         if not target.exists() or sha(source) != sha(target):
@@ -180,8 +178,7 @@ def shared_assets(book_id):
 def fingerprint(path, data):
     parts = [VERSION, sha(__file__), sha(path), sha(TEMPLATE)]
     extras = [ROOT / 'scripts/book.css', ROOT / 'scripts/book.js', ROOT / 'scripts/teacher-highlights.css',
-              ROOT / 'scripts/teacher-highlights.js', ROOT / 'scripts/site_access.py', ROOT / 'scripts/example_guidance.py',
-              *(ROOT / 'scripts' / name for name in ACCESS_NAMES), *sorted(VENDOR.rglob('*'))]
+              ROOT / 'scripts/teacher-highlights.js', ROOT / 'scripts/example_guidance.py', *sorted(VENDOR.rglob('*'))]
     if data['book_id'] in ['bx1', 'bx2', 'bx3', 'x1', 'x2']:
         extras.extend([ROOT / 'scripts/visual-book.css', ROOT / 'scripts/visual-book.js', *sorted((ROOT / 'scripts/visual-assets').glob('*'))])
     for p in extras:
@@ -382,7 +379,6 @@ def page(data, blocks, components, student=False):
     examples = sum(q['category'] == '例题' for q in questions)
     foot = '本文件为独立学生阅读版，不含答案、解析与教师材料。' if student else '原始教材与教参只读保留；缺答、来源疑点与校核状态见本节检查记录。结构、离线渲染和打印检查不代替数学复核。'
     mode = 'student' if student else 'teacher'
-    access_assets = access_head('../_shared/')
     blocking = [i for i in data.get('issues', []) if isinstance(i, dict) and i.get('severity') in ['blocking', 'error', 'critical']]
     warning = ''
     if blocking and not student:
@@ -427,8 +423,8 @@ def page(data, blocks, components, student=False):
         )
     review_script = ''
     return f'''<!doctype html>
-<html lang="zh-CN" data-mode="{mode}" data-section-id="{esc(data['id'])}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="author" content="chengbai"><title>{document_title} · {'学生阅读版' if student else '教师整合版'}</title>{access_assets}<link rel="stylesheet" href="../_shared/vendor-katex/katex.min.css"><link rel="stylesheet" href="../_shared/book.css?v={sha(ROOT / 'scripts/book.css')[:12]}">{visual_assets}{extra_style}{highlight_assets}<script defer src="../_shared/vendor-katex/katex.min.js"></script><script defer src="../_shared/book.js?v={sha(ROOT / 'scripts/book.js')[:12]}"></script></head>
-<body><noscript><p>请启用 JavaScript，再输入访问口令进入阅读。</p></noscript><a class="skip" href="#reading">跳到正文</a><div class="reading-progress" aria-hidden="true"></div><button id="toc-backdrop" aria-label="关闭本页索引" tabindex="-1" hidden></button><aside class="sidebar" id="page-sidebar"><button id="toc-dismiss" aria-label="关闭本页索引">×</button><a class="brand" href="{'#top' if student else '../index.html'}">沪教数学<span>教材 × 教参 · 整合书</span></a><div class="volume-label">{esc(data['book_title'])} / {esc(data.get('chapter_title', ''))}</div><div class="spine-number">{spine}</div><div class="toc-tools"><label for="toc-search">本页索引</label><input type="search" id="toc-search" placeholder="查找正文、例题或题号"><select id="toc-filter" aria-label="索引内容筛选"><option value="all">全部位置</option><option value="content">正文与概念</option><option value="example">只看例题</option><option value="exercise">练习与习题</option></select><p id="toc-count" role="status" aria-live="polite"></p></div><nav class="page-toc" aria-label="本节目录">{nav}</nav><div class="sidebar-foot">{'学生独立文件' if student else '教师阅读 / 备课'} · 点击索引定位</div></aside>
+<html lang="zh-CN" data-mode="{mode}" data-section-id="{esc(data['id'])}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="author" content="chengbai"><title>{document_title} · {'学生阅读版' if student else '教师整合版'}</title><link rel="stylesheet" href="../_shared/vendor-katex/katex.min.css"><link rel="stylesheet" href="../_shared/book.css?v={sha(ROOT / 'scripts/book.css')[:12]}">{visual_assets}{extra_style}{highlight_assets}<script defer src="../_shared/vendor-katex/katex.min.js"></script><script defer src="../_shared/book.js?v={sha(ROOT / 'scripts/book.js')[:12]}"></script></head>
+<body><a class="skip" href="#reading">跳到正文</a><div class="reading-progress" aria-hidden="true"></div><button id="toc-backdrop" aria-label="关闭本页索引" tabindex="-1" hidden></button><aside class="sidebar" id="page-sidebar"><button id="toc-dismiss" aria-label="关闭本页索引">×</button><a class="brand" href="{'#top' if student else '../index.html'}">沪教数学<span>教材 × 教参 · 整合书</span></a><div class="volume-label">{esc(data['book_title'])} / {esc(data.get('chapter_title', ''))}</div><div class="spine-number">{spine}</div><div class="toc-tools"><label for="toc-search">本页索引</label><input type="search" id="toc-search" placeholder="查找正文、例题或题号"><select id="toc-filter" aria-label="索引内容筛选"><option value="all">全部位置</option><option value="content">正文与概念</option><option value="example">只看例题</option><option value="exercise">练习与习题</option></select><p id="toc-count" role="status" aria-live="polite"></p></div><nav class="page-toc" aria-label="本节目录">{nav}</nav><div class="sidebar-foot">{'学生独立文件' if student else '教师阅读 / 备课'} · 点击索引定位</div></aside>
 <div class="book-shell"><header class="toolbar"><span class="toolbar-label">{'学生阅读' if student else '教师阅读'} <span class="subtle">/ {toolbar_ref}</span></span><div class="controls">{controls}</div></header><main id="reading">{warning}<header class="chapter-cover" id="top"><div class="eyebrow">SHANGHAI MATHEMATICS · {eyebrow}</div><p class="edition">{'学生阅读版' if student else '教师整合版'} / 沪教版高中数学</p><h1>{title}<span class="cover-dot">.</span></h1><p class="cover-deck">{esc(data['book_title'])}<br>{esc(data.get('chapter_title',''))} · 保留教材主线与原题</p><div class="chapter-meta"><span>{len(modules)} 个阅读模块</span><span>{examples} 个例题</span><span>{len(questions)-examples} 道练习与习题</span></div></header><div class="book-body">{''.join(parts)}</div><footer class="book-footer"><p>{foot}</p><a href="#top">返回本节开头 ↑</a></footer></main></div>{components['print_panel'](student)}<div id="status" role="status" aria-live="polite"></div>{review_script}</body></html>'''
 
 
@@ -516,7 +512,7 @@ def render_section(path, force=False):
     standalone = student.replace('../_shared/', '').replace('href="../index.html"', 'href="#top"')
     with zipfile.ZipFile(out / 'student.zip', 'w', zipfile.ZIP_DEFLATED) as z:
         z.writestr('student.html', standalone)
-        for name in ['book.css', 'book.js', *ACCESS_NAMES]:
+        for name in ['book.css', 'book.js']:
             z.write(shared / name, name)
         for name in ['visual-book.css', 'visual-book.js']:
             z.write(shared / name, name)

@@ -7,7 +7,7 @@
   "title": "统计估计",
   "section_json": "batch/sections/bx3/bx3-13-5.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-13-5",
-  "fingerprint": "3b98296e8f92d268fe7d1fe4d3c0a0147d2dc256a57cf8e89bdee124d7741d1f",
+  "fingerprint": "4df848bdafaada8149921d9840219a65ba86336f066ae391f647e39e7f180e7d",
   "status": "rendered",
   "questions": 19,
   "answers": 19,
@@ -161,9 +161,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "92df6e602ed50589b2ca8a68ba7b7819d2fffe4e6286c283e3f2c70bea4e23d0",
-    "student.html": "0836ae78c9c16d93e3d5f68758be9c7d7949f44acf213c90b0e3cbbaad20a0bd",
-    "student.zip": "fa7dd76e957e7911a40b5e994099a3499c7a72c34b6dfb0fe62e3b8390583d7b",
+    "teacher.html": "bac779cf44b7334f75cbef01406a56054e18c4b5c3dc0d8cd39434b5520cd3d0",
+    "student.html": "c55eaab2feb3a1cfdde3e2795b3207b39f76ea04a0ca8396e5f9549c8f4ab355",
+    "student.zip": "3a37657a272afb98da1816b94798c380f2494ebdad7daa0277a9e2d2e915d90e",
     "content.json": "dc065f26778172473276ac7fbf3e12b652f0fe1705638a001640547772759738",
     "teacher-guidance.json": "6b2498195dea8943f0f99a99b62c60d8db100cad9ca91c5bf5c0cb65086ae1dd"
   }

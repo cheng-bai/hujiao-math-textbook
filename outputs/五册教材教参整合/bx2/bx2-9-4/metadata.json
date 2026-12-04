@@ -7,7 +7,7 @@
   "title": "复数的三角形式",
   "section_json": "batch/sections/bx2/bx2-9-4.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-9-4",
-  "fingerprint": "b26e8201d504985e849f429e294c8d8a96da9b04d2188ae5ed125314d6a53335",
+  "fingerprint": "aa991e6d68319855c0110bc1eedc1fc4487e7d20a307f6b6f3e23b85f8763654",
   "status": "rendered",
   "questions": 16,
   "answers": 16,
@@ -138,9 +138,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "acf60cf476525d002e64f2a57b98e4720a38f2c3685aecf1ee19fd4282e0f3b0",
-    "student.html": "6d3bfd2f082906e2f306cd972b02375f12b3fe3d983ec8f6f5630de07cf63405",
-    "student.zip": "177e31341e3f12654f5501be5f94454550f163ff8409c948b9480fe3ba77a5be",
+    "teacher.html": "5a300b30c3ee00a2c7a5610905417a120962b9c23b1bae3080dc7222ee86ea2d",
+    "student.html": "e59435e36511f343554c471f74e3f2186bef2e58c9965f3738d39e2d7ad22fe3",
+    "student.zip": "b8a0114f8311d0a9db85917c15097b6f6639b764ac0a8566c800e4915c6a5e48",
     "content.json": "e2fb9e2d6ed0c0bc7abd8633ce57808c3a389d0b4d06eceda9e72693e82fa90c",
     "teacher-guidance.json": "4c63802996cb7b391df27bf8a72b101e4c39450640c4ccee5197a79100171b5d"
   }

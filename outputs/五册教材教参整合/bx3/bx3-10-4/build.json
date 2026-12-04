@@ -7,7 +7,7 @@
   "title": "平面与平面的位置关系",
   "section_json": "batch/sections/bx3/bx3-10-4.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-10-4",
-  "fingerprint": "c5ff29fface3c811a5c36ed0e5df0000a0987f0756b74d30c5666c4fc4d7c433",
+  "fingerprint": "df4bfc49785e43235f0051eff4fc213644dca7ad379c0a4b326da5a4eb84289e",
   "status": "rendered",
   "questions": 25,
   "answers": 25,
@@ -196,9 +196,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "7f9bb5160f863fac2598edf7e0604cf5f4869abdfdf95540ffed27b6390aa346",
-    "student.html": "00df90774550ffd9e30975342d20dca608f05b5c8512de10c596f74e76314ebd",
-    "student.zip": "13a1d6a65a77f9c3aedf79aac53ea997026b0ce5d63a94ea38c159be42259861",
+    "teacher.html": "06796d1ab6c494f06b3a0f661612ec4b67308c7193ea04300851f8f50812a99c",
+    "student.html": "cdcddd3dac9b3312f479d727c1de23bcbf92ce388ccabb40ab34335617b8b6b9",
+    "student.zip": "107e0a72244f449e454bd64cde611ac3bd5942516c698707574a801c113b9225",
     "content.json": "da610aa9378dcee1ff7c2e468b3eaef48586b35b16634e976bd651ca49393d1b",
     "teacher-guidance.json": "f643e7abd3e10c5b40ea48f507a2886b67bb2c295119bd86c9f2f5e8f3873925"
   }

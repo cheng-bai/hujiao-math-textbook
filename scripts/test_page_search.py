@@ -9,7 +9,6 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 from project_paths import launch_browser
-from test_print import unlock_access
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -49,7 +48,6 @@ class PageSearchTests(unittest.TestCase):
 
     def open_page(self, name):
         self.page.goto(self.base + name)
-        unlock_access(self.page)
         self.page.wait_for_function('document.documentElement.dataset.math !== undefined')
         self.page.locator('#toc-toggle').click()
 

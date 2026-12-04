@@ -7,7 +7,7 @@
   "title": "复数及其四则运算",
   "section_json": "batch/sections/bx2/bx2-9-1.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-9-1",
-  "fingerprint": "7ed9437670af00fd4d81b84a5d8e121ef805f34fb4db70ff058818035a31ee15",
+  "fingerprint": "ccb7e15e3b3344b3920531162377ae95d78f1e6a786e425ada583b1f791547c7",
   "status": "rendered",
   "questions": 34,
   "answers": 34,
@@ -137,9 +137,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "cb4486d649c6601188d7d9a0fe8c59239c0597b80693bd152220a63d7eba5619",
-    "student.html": "2eebc0d8754df45f5e30e4cc855ebcbc1c23059b5180fe96591bcfc17502f6ff",
-    "student.zip": "d37968ed8504c7061d91da67ddd081feca019843daf79f871cbe29f311b5261c",
+    "teacher.html": "9d56efd306d11ca1bb65bffaecc03f4c85adf322b9c08d9e681b71bbb3b0eb1e",
+    "student.html": "4cc051d1531f39ed8226c391a9adef48933df54ba8420af385d1286572884ec1",
+    "student.zip": "b4f9f55501f827c8ae687bc2fc32613af1bd05bd42a129959a0303b8254e5926",
     "content.json": "c533afb09c79ddd3b2a9d3871fca88593ea83e94aac2b6ec58ee8426711e6723",
     "teacher-guidance.json": "84a6fe1e9262024f136c9eccc3f704dbf0e2ee006ea2db5dc6c492fc62991e7c"
   }

@@ -7,7 +7,7 @@
   "title": "椭圆",
   "section_json": "batch/sections/x1/x1-2-2.json",
   "output": "outputs/五册教材教参整合/x1/x1-2-2",
-  "fingerprint": "5e39dbc9000ce3a8b32f381d1310394ede8bcf6bb670c6262a45452ad9650ac7",
+  "fingerprint": "b9a8a29f0cc45c6128cb05df21e69f4d33761f7d6951664fbfe483c828b7c989",
   "status": "rendered",
   "questions": 20,
   "answers": 20,
@@ -171,9 +171,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "83bb0191f97c4c24afc41f24214f9d0c98ad3953ea5a282d3856d8777a0d3d8c",
-    "student.html": "5ae7b517490823e6dcfc8640a634c5f155f3dbf8c4c5c81225dfcc081f6b48f4",
-    "student.zip": "f33b686cd69718f17e33250d8d8dee663419abebe1095fb966b9922064784ab5",
+    "teacher.html": "900e5a6cb70e79c1e775e720ca4505bebb938be5751d268394e8f8351c5a95d3",
+    "student.html": "45a1dcc75b18da4363743dc3a3d7d6474653e050903d3867d71969285e3f68d0",
+    "student.zip": "7cf0f359d5fcd7932b0b5fd4bfa058073cd81c08a62c57b9d6508d4089d91bfa",
     "content.json": "a2344d84c54be17b46029813d67e3b028b74c9710dc04ea550493122b7e2a0b6",
     "teacher-guidance.json": "e9d0ee333568ba5af169894f6eddc3bd1f2f33e9f8003500901c783c5e2a26db"
   }

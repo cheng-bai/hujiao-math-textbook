@@ -7,7 +7,7 @@
   "title": "幂函数",
   "section_json": "batch/sections/bx1/bx1-4-1.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-4-1",
-  "fingerprint": "2a201a7e8a85ecaf5995bfa1c7b89d347477edbe265c8217babcff28a5773549",
+  "fingerprint": "eeabe401b829d13029de60005afae8915e2846b445f086a6348adb5e1350e062",
   "status": "rendered",
   "questions": 22,
   "answers": 22,
@@ -151,9 +151,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "3f23a20e0a962a44a327d69df34de9b721a2a79fb459edae3c143f7b07d11bdb",
-    "student.html": "c7ff2930a6bc63d1566416c132a8af7f99b6ed766bbaf9c6c13af6af2e5e2c47",
-    "student.zip": "ddf117536f7163a94ae8e7eb9989481776e862b132422fdd489d766300a30f04",
+    "teacher.html": "6e99402bca849e0668d84f7a8ed84b6316a180e9c073e4fb75bcb83503dd695b",
+    "student.html": "6c13fc7725a31c7d7f3db61dea02cea3a78bb86fbb8dcd705595a6bbb586831f",
+    "student.zip": "0c84f10712588d0ad861894f6136f1d9715f7d5cdc9ecc83d9b5a4db629c8534",
     "content.json": "ae97890faa4b2de09c899da692a2a01ec182ba70b0af54adca447ac03cd26e46",
     "teacher-guidance.json": "568452713f621a675afca99c9bf32ad9f68a259780516199d4b9ef2970ed4993"
   }

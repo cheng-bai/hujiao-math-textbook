@@ -7,7 +7,7 @@
   "title": "常用三角公式",
   "section_json": "batch/sections/bx2/bx2-6-2.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-6-2",
-  "fingerprint": "cf9f1527cf64d6a37aee9f14e96b7e63d96ccd1b732f54a5b6b2bb4d31c9052d",
+  "fingerprint": "9da68158e722a9d0364dbc0530d5dc2d457e2fe6408d761845f76bfdf06d32cd",
   "status": "rendered",
   "questions": 51,
   "answers": 51,
@@ -271,9 +271,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "59d734e125c94f87c6a7ef5f63f456a3dfba0e84e91337c6ec9dd3743d6a848a",
-    "student.html": "c43d690b9010ed1c3ea25f3887a6d5498b37f9c5b6dd782ed9e6a59fa5bf8e32",
-    "student.zip": "f7e11abbd3fc1e411af22e5db2625ebb0c327893e84bc80faaa8c527da05065f",
+    "teacher.html": "1caffbd21f7a361a277a2694c986d8462ff9b575a8ece3837ee138a12cd9b130",
+    "student.html": "b76886513078e13e75b96f6cd980547e37c81d5da33d696fc64e1f1028613d5d",
+    "student.zip": "0dcb837bef9f61b49bdafd8f7d0311a8e62ba495df1aba885f294347ae17289a",
     "content.json": "eab7f671dd0de2f81c6c040d50721f06628b14b77aa0d81338a8354cc4174b30",
     "teacher-guidance.json": "e2173f457929cf397a81dc393ae0e69c7f2e5770647151b8279e07e56f1a54b9"
   }

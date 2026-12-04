@@ -11,7 +11,6 @@ from playwright.sync_api import expect, sync_playwright
 
 from project_paths import launch_browser
 from teacher_highlights_schema import storage_key
-from test_print import unlock_access
 
 ROOT = Path(__file__).resolve().parents[1]
 SECTION = 'x1-1-2'
@@ -50,7 +49,6 @@ class TeacherHighlightBrowserTests(unittest.TestCase):
         context.add_init_script(f'if (!localStorage.getItem({key})) localStorage.setItem({key}, {value});')
         self.page = context.new_page()
         self.page.goto(self.url)
-        unlock_access(self.page)
         self.popover = self.page.locator('#teacher-highlight-popover')
         self.dialog = self.page.locator('#teacher-highlights-dialog')
 

@@ -7,7 +7,7 @@
   "title": "正弦型函数的图像",
   "section_json": "batch/sections/bx2/bx2-7-3.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-7-3",
-  "fingerprint": "38e156d1aeef776b13f96db1e9c659cf5cdd1615bb7532231179417568bf0c95",
+  "fingerprint": "3ef9af51189fabfc6cab37aa2eb340ab135274beb4d3e9faf39d9e6f5ef7ae7e",
   "status": "rendered",
   "questions": 14,
   "answers": 14,
@@ -163,9 +163,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "6e8580bda3cafbced46aa70731b90ea4e5658baa547640950db0d8ca5ede64f6",
-    "student.html": "3e6b7b96fee9e75e090adfda534f5379d19c9a67007d741658edd4ecbe81f947",
-    "student.zip": "babe69cd3cf4fb8cb4bd86428af76c870e8001a57ea78f92e7c8534b8bc25d5d",
+    "teacher.html": "d40eae310609c812d642a69c72c93e5a843a4d494352119d20dfcadc5978089d",
+    "student.html": "97700f342d55a2786a7159692610a69adae3bd5067c1c7f49590fb2b20ae7bb7",
+    "student.zip": "a9af46f97a105af1b5e18253f03d75905c4aa773509e83ed4b464e3d73b7e180",
     "content.json": "d3e350f250e488c99587c8f2cc68f09a2ecdee93e67bfc3d1e3996e6d58212a4",
     "teacher-guidance.json": "30a0a5236750e78e3c352c89bc6601716fc6c23ab4dda6d3d5acbb1c387f86cd"
   }

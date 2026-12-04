@@ -7,7 +7,7 @@
   "title": "向量的应用",
   "section_json": "batch/sections/bx2/bx2-8-4.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-8-4",
-  "fingerprint": "4e31029a8a39e277052412609ebb349a2589c2842e86b5e365b228107d36c4c7",
+  "fingerprint": "058306b6dc84a7583fae792ab3374a57400570c1bfb441f71c7b273fb3bcd9cc",
   "status": "rendered",
   "questions": 22,
   "answers": 22,
@@ -157,9 +157,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "6e46c01fdd888c354476f6048d621fffce7d23d55c1a8632970f5387ea3daa60",
-    "student.html": "c10be5eff9c26effc0ea15dcd6c8cda3618e0fd9f1e3526dad64fbfdc83c3d4f",
-    "student.zip": "57b66e228eaa301419f682b8e1a62d6d312400b4fe0a336eb52e64f5c86700b7",
+    "teacher.html": "54666674b8322195c68fb30738d8d1c81d21d5d47cb1eba25db708d902798475",
+    "student.html": "aff1f0b14870405f5bf07ca5d33a62ccf6e00b94be7565f3072a0b690ce5a62a",
+    "student.zip": "03330e35dfc6e2a4c47e30d73708a7d9a4b7c1005fdbb038394728282e149b40",
     "content.json": "b3fb504a2c8a06fdc7db01e058e2b626cd4e063e85bf2ba181417f7b45361444",
     "teacher-guidance.json": "065e4aa2aba1ef4d30805bf5e2429ca0f11db02e7ebaa5ffd4f85b0e30e4839d"
   }

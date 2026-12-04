@@ -249,9 +249,7 @@ addEventListener('resize', () => {
   setTocOpen(innerWidth <= 720 && document.body.classList.contains('toc-open'));
   scheduleToc();
 });
-addEventListener('site-access-granted', () => { revealAnchor(location.hash); scheduleToc(); });
-addEventListener('site-access-locked', () => setTocOpen(false));
-if (document.documentElement.dataset.accessState === 'granted') revealAnchor(location.hash);
+revealAnchor(location.hash);
 scheduleToc();
 function updateProgress() {
   const max = document.documentElement.scrollHeight - innerHeight;

@@ -7,7 +7,7 @@
   "title": "抛物线",
   "section_json": "batch/sections/x1/x1-2-4.json",
   "output": "outputs/五册教材教参整合/x1/x1-2-4",
-  "fingerprint": "1f0749ed089eb27c8dc289fdb689414391eee022349731fdcc3242d04462b2cb",
+  "fingerprint": "80a28668a7ddabd681cf7368ab1fba7f6233218b963ed78305ca9148c6d43e74",
   "status": "rendered",
   "questions": 19,
   "answers": 19,
@@ -162,9 +162,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "6477eb6537b00b23398aa7d5af67e365ec72cd15f922a66b10eb5fdeb62ad43a",
-    "student.html": "378f48a8d8b527a134e91d804c8d7de6f0dc080751dc6116192f55183a6c645e",
-    "student.zip": "adf931b474909f2fe5bf2b34c4352919373818ad022c8c56e25db3ea4562a4b2",
+    "teacher.html": "57691df3ce0add90ca4b7d9f2af8be4595cf4417cf366754d4c105204190d565",
+    "student.html": "5bca4c0e96a7df205658a634660d74b376f410cccef0ce934b60c1a71d15abf8",
+    "student.zip": "4d90b6271d9336404b3beac5d029581ba22b9a90eb5c5d2fcb5eeb3f4f537359",
     "content.json": "98fd715c80f70a0729ec5669a54783f35cdfe92f0b2f2a44f3d4b5cb463c340d",
     "teacher-guidance.json": "7d45845aec13b19e58359e944e5b963623cb485f8784dee9a326e20c373a4b6c"
   }

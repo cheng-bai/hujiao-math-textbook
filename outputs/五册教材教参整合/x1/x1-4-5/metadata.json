@@ -7,7 +7,7 @@
   "title": "用迭代序列求 √2的近似值",
   "section_json": "batch/sections/x1/x1-4-5.json",
   "output": "outputs/五册教材教参整合/x1/x1-4-5",
-  "fingerprint": "83c8b75b6c2fb22c446b88a125b9f9af41a03feecbaa14fb73dbff076900d15a",
+  "fingerprint": "b0f208b78e8773547642d6c1706bdb9536b002d4b97a71edd513e86e909dfbea",
   "status": "rendered",
   "questions": 3,
   "answers": 3,
@@ -40,9 +40,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "cdd37b1c77ad19b659e1bd8220895ac418863177906c74697de4ebf7061953b9",
-    "student.html": "fb1a2e3e77df68b4de0295069c3ca7b0df2fb7411bac486701a1d464b87e150c",
-    "student.zip": "8606292e6595c5c748c691a03d86d108a5a1e2939636292b1efed8edca3f2adc",
+    "teacher.html": "b60a4eed15ee1ee4a7dbd7be225b40a28062a2774e4d474aa1afe3841c57f2e4",
+    "student.html": "cc84d7035c05e93fa422ee94698c5a3c2e36a94e3b8b9d1f0cc84c7ec7fad83e",
+    "student.zip": "e3438b49510f3dfd042fa83f908a41963a14e18bc2cde16514a0e8021af2d100",
     "content.json": "6df2ff57524efbfbd70d9f3af81f259334c5de60e898cfbc693d9bb8ccd09869",
     "teacher-guidance.json": "8ed0127615d206e7949ff66657dd8208e411aa6c1ddc52208f023aceeaa0ca41"
   }

@@ -7,7 +7,7 @@
   "title": "空间向量在立体几何中的应用",
   "section_json": "batch/sections/x1/x1-3-4.json",
   "output": "outputs/五册教材教参整合/x1/x1-3-4",
-  "fingerprint": "c4e2f3249bfd1617cf26399f8edcd615da5e81ad8612109325e6930dc695fc6c",
+  "fingerprint": "b389feef463e562e41820b31a01edb40136b64a7e9ce6b34b5477221f999e195",
   "status": "rendered",
   "questions": 28,
   "answers": 28,
@@ -258,9 +258,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "21f16af3896249388dfc4ce32159ba84e7d69d5b74bc4bde23781eee25949012",
-    "student.html": "e0dd5c0efc93fd86213a41473a9ecd5fa6eba3012b16113d92f9878572f90f8b",
-    "student.zip": "4832102fff1f036c8a36aa5c166a0c04061ada45d0b84a5a8b17c9b1bbfa8085",
+    "teacher.html": "58baad9618c9a1a2c46b46df2b1093f8c67587c698fc2562a89c207e7c94c966",
+    "student.html": "b8daeca3fa00acff2fd47c4f844637fed59e2eb814a2d784ea1678b678fe0f1a",
+    "student.zip": "d80132dca93a3ab6ca9c773fab58480481fbcec39117704158d4746a46099339",
     "content.json": "b89e38cfbcd042e9c63c55eb3a43c393386819dfb9f71eaaff60f2d8599a8716",
     "teacher-guidance.json": "3c47a613ac3fb12b36a34d9b1e440475d54c66790c648f903675daff76f54d68"
   }

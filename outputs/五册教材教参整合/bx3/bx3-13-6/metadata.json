@@ -7,7 +7,7 @@
   "title": "统计活动",
   "section_json": "batch/sections/bx3/bx3-13-6.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-13-6",
-  "fingerprint": "f83e1e183eeafa48e20f31e5fa0341536100ffd482a971b4741b6871acc4d836",
+  "fingerprint": "da754145e7777ff65f701e95479e4a2c49042d23b471a92d2508a1fb652aa8c7",
   "status": "rendered",
   "questions": 6,
   "answers": 6,
@@ -40,9 +40,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "1b4f0beedc684cb9c75360b1a94f304dabb0256b398ee085b5d5709e2df695ec",
-    "student.html": "5b4e487180ff7094c1203e671fc6f162056c205ba9b679f3a04494e8e520844b",
-    "student.zip": "6881fc3ca393771659e3368c4e87a0ca8df3c2e5f747423966fa839e5849044d",
+    "teacher.html": "7def3c5c4aff01dd0fb216e302ecd7b3d65cae0732cf8be9f12cb8746488a04c",
+    "student.html": "1b7606c835ee4535f953f12eb55cf856fe18c33d4ebf68296ba3d694756f0a1d",
+    "student.zip": "260a3cf8d080bd05392b69ac2563ba237e43cdc83c116a440a32504d014b58d9",
     "content.json": "29020397638bf156928bca6ca18039bf656c8601150ab4a6005063ec8ab759ab",
     "teacher-guidance.json": "89611d18168e96825b1e2d82b543e5db1ecc37ef2069f565cbdab17b84fd80ed"
   }

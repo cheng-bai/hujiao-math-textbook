@@ -53,7 +53,7 @@
       "outputs": ["outputs/五册教材教参整合/"],
       "commands": ["python3 -m unittest discover -s scripts -p test_reading_features.py -q"],
       "checks": ["重建后用 batch_validate.py 定向验证五册代表节，单浏览器串行", "仅题、题答、正文及教师说明组合；带图题、长公式、超页长解答", "屏幕折叠状态不影响打印内容；长题允许说明后自然续页"],
-      "warnings": ["结构测试不能证明实际分页；必须看当前打印 PDF", "修改前核对旧专项脚本是否适配入口口令"]
+      "warnings": ["结构测试不能证明实际分页；必须看当前打印 PDF"]
     },
     "visuals": {
       "title": "实验与可视化编排",
@@ -64,7 +64,7 @@
       "outputs": ["scripts/visual-assets/", "outputs/教材可视化资源库/", "outputs/五册教材教参整合/"],
       "commands": [],
       "checks": ["先声明对应实验族与入口，再选择其模型/浏览器测试；不默认跑全量", "数学边界、教学价值、状态恢复、旧编排、学生载荷、离线与打印回退", "封存新增版本，不原地覆盖资源包"],
-      "warnings": ["资源库仅通过封存工具创建新版本；readonly_inputs 禁止的是手改旧包", "缺少明确理解障碍和可操作收益，不自动插入教材", "视觉专项旧脚本的口令适配状态须先检查"]
+      "warnings": ["资源库仅通过封存工具创建新版本；readonly_inputs 禁止的是手改旧包", "缺少明确理解障碍和可操作收益，不自动插入教材"]
     },
     "build": {
       "title": "渲染、缓存、状态与可移植性",
@@ -75,18 +75,18 @@
       "outputs": ["outputs/", "batch/state/"],
       "commands": ["python3 scripts/test_build_roundtrip.py", "python3 -m unittest discover -s scripts -p test_portability.py -q", "python3 scripts/check_release.py"],
       "checks": ["先做单模块/单节兼容提取，保留旧 CLI 与退出码", "冷/热缓存、来源漂移、资源删除、学生 ZIP 白名单与状态采用", "静态通过不代表浏览器、数学或教学已通过"],
-      "warnings": ["当前 runner 刷新目录时会同步其他第一方输出页的门禁，因此保守列出整个 outputs；不是只写选中章节。先核对 site_access.FIRST_PARTY_OUTPUTS 和未跟踪试点", "构建和调度指纹目前用途不同，不直接改为一个相等的值", "样章模块有启动 I/O，正式构建当前通过 AST 提取组件"]
+      "warnings": ["先核对当前构建范围和未跟踪试点", "构建和调度指纹目前用途不同，不直接改为一个相等的值", "样章模块有启动 I/O，正式构建当前通过 AST 提取组件"]
     },
     "release": {
       "title": "发布检查与部署",
       "scope": "release",
       "requires_section": false,
-      "read": ["README.md", "docs/发布架构与候选版本方案.md", ".github/workflows/ci.yml", ".github/workflows/pages.yml", "scripts/check_release.py", "scripts/site_access.py"],
-      "edit": ["docs/发布架构与候选版本方案.md", ".github/workflows/ci.yml", ".github/workflows/pages.yml", "scripts/check_release.py", "scripts/site_access.py", "scripts/site-access.js", "scripts/site-access.css"],
+      "read": ["README.md", "docs/发布架构与候选版本方案.md", ".github/workflows/ci.yml", ".github/workflows/pages.yml", "scripts/check_release.py"],
+      "edit": ["docs/发布架构与候选版本方案.md", ".github/workflows/ci.yml", ".github/workflows/pages.yml", "scripts/check_release.py"],
       "outputs": ["outputs/五册教材教参整合/"],
       "commands": ["python3 scripts/check_release.py", "git diff --check"],
       "checks": ["按文件白名单暂存，排除未跟踪本地试点", "先授权再提交/推送；部署还需单独核对当前授权", "区分本地、远端、CI、Pages 与线上实际内容"],
-      "warnings": ["本工具不会推送或触发部署", "候选发布与白名单目前仅为方案，当前 Pages 仍复制完整 outputs；不要声称新流程已保护线上", "Pages 当前手动触发；前端口令不是账号认证"]
+      "warnings": ["本工具不会推送或触发部署", "候选发布与白名单目前仅为方案，当前 Pages 仍复制完整 outputs；不要声称新流程已保护线上", "Pages 当前手动触发"]
     },
     "docs": {
       "title": "产品文档、架构与 AI 接手工具",

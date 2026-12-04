@@ -7,7 +7,7 @@
   "title": "解三角形",
   "section_json": "batch/sections/bx2/bx2-6-3.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-6-3",
-  "fingerprint": "a45969461e01c8b2ddd6076d974aea10acde7255d53329887a948fd67e88d875",
+  "fingerprint": "646aec9804d1579f74ef75e2a94c194196487c5aa7f3d4ac3aa3c7006d959569",
   "status": "rendered",
   "questions": 43,
   "answers": 43,
@@ -229,9 +229,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "a901daac1bdda51f19aadcc94d55c73582fbaf995ef616ca5b5db69c410e4510",
-    "student.html": "f09db27ed27f7c25cec4e609187c0175f9e7f811427ebc5047d41c27aad44dc2",
-    "student.zip": "4ba6ab86192de5bd127955ddcb1ef0b169f9b7f3e6c06d1b71b41b75191767ba",
+    "teacher.html": "8118b6fd0f41f2e229ca62e77606d37dee36c6a62009a9a9c04749bf94684bf9",
+    "student.html": "176934ac578ffc8ba779899071aef92127f246f5b2ea96244315c262b0279930",
+    "student.zip": "7a2ef9e2be3e50b59686655735e02c9669a4601e64b528834656ca6a4ab05a1a",
     "content.json": "25d17314cde8edf4c07736134153ddb23bdea48b217c731dc6c5b841241185c3",
     "teacher-guidance.json": "a971d9e9d2e501504f0cb8121a09ca7c2fd2c664aee8fc28d7d60b1d9709a88b"
   }

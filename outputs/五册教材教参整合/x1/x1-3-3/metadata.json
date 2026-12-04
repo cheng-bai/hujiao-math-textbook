@@ -7,7 +7,7 @@
   "title": "空间向量的坐标表示",
   "section_json": "batch/sections/x1/x1-3-3.json",
   "output": "outputs/五册教材教参整合/x1/x1-3-3",
-  "fingerprint": "a74437043d4a438ed6fb6e5da0f841257fab6b8454e58a9b4c224defc564c4b1",
+  "fingerprint": "958196494ba5740c4efd6c9f70dd86c5e78d1101ea07e8f2e472c8298f7a08fc",
   "status": "rendered",
   "questions": 13,
   "answers": 13,
@@ -129,9 +129,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "d5fe2d57ec0cb7a2c783ae9075ed6dcc6e06509fb74be73741bba3041dcf7d8b",
-    "student.html": "c15535d2f64ad64ce570c94184bb52e4816f88cd4b5af270661a5d188ba5c3ce",
-    "student.zip": "be98bb90c997baa2109ed966e1456eb4ec1f6124469ea9cc3dbed4a5706b122c",
+    "teacher.html": "7a4cc584933d04d91d23530a0aee4c3b608232ccf16cad265bc2827aed3b5258",
+    "student.html": "da904b5fc551bd82f65636e62c313027b66efe406e2ef55b4dae611e1a612653",
+    "student.zip": "d37dcdba353f34da0bdd2b9640bcb6ddc37d664ecebe7452d48192fb71c42f98",
     "content.json": "525cebf070b466b2dd51b247ebb411766e37921e8625bf9b44e3adfebdbb1c4d",
     "teacher-guidance.json": "faa201cb9d96418183a32932a7a8388e792e166e4ad7ee72f5a008507f7ffbc5"
   }

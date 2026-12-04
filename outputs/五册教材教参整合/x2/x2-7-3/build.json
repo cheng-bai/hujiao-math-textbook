@@ -7,7 +7,7 @@
   "title": "常用分布",
   "section_json": "batch/sections/x2/x2-7-3.json",
   "output": "outputs/五册教材教参整合/x2/x2-7-3",
-  "fingerprint": "4b9bcfa2d2ae3f406c5621a77ac7d8808ad49a98d3d840054f7f4983ca32b114",
+  "fingerprint": "4d8a4e2372b1586b32060728df4d6b72890742ed9169783b088e5ac74739074e",
   "status": "rendered",
   "questions": 19,
   "answers": 19,
@@ -160,9 +160,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "8a35ec9ba342c3c017182b29e9572949c608bd809dd6b81d63c97b23879b535a",
-    "student.html": "9a5f6ee8010425dc170c4b84e46a9cb42859abe1319d4a72c6a52716303f9f1e",
-    "student.zip": "7ed29f02577d0ca02fa6aaec936c46adb2529b90e309861e50033ec1a57a1166",
+    "teacher.html": "5e47c1756bc1684e6ccc0f5b6e4fc6f7f0e59567b94b14f12a7a05f7a9e73989",
+    "student.html": "32f40b4d32f194ec721dcbb9da507a2b27297a8ebd2fab49407b6c3be27d4952",
+    "student.zip": "c960a28c5d99d4be6a2901cd2df2b31c4732700b4b96f3f12caf6c54c3e4e020",
     "content.json": "9aaf33d74613a47b1424557b7b9ee9db3413366e2cbdf414ec1dc8ade3c1ea0c",
     "teacher-guidance.json": "1116d12733e28a365bb28fc62599e52c0554a49d47a6a2c93490a419c49e5049"
   }

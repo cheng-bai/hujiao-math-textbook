@@ -155,7 +155,7 @@ CSS='''
 
 def page(title, subtitle, body, extra=''):
     vendor='assets/vendor-katex/'
-    return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><link rel="stylesheet" href="{vendor}katex.min.css"><style>{CSS}</style><link rel="stylesheet" href="assets/site-access.css"><script defer src="assets/site-access.js"></script></head><body><noscript><p>请启用 JavaScript，再输入访问口令进入阅读。</p></noscript><header><div class="meta">沪教数学教材 · 审阅样稿 · 2026-10-21</div><h1>{title}</h1><p>{subtitle}</p><nav><a href="index.html">10张高清重绘小样</a><a href="images.html">708张图片清单</a><a href="difficulty.html">30题难度校准</a><a href="README.md">说明与复现</a></nav></header><main>{body}<p class="footer">审阅资产不覆盖原图，不改题干与原答案；图片分类与难度量表仍待审定。</p></main><script src="{vendor}katex.min.js"></script><script>document.querySelectorAll('[data-tex]').forEach(e=>katex.render(e.dataset.tex,e,{{displayMode:e.dataset.display==='true',throwOnError:false,strict:'ignore',trust:false}}));</script>{extra}</body></html>'''
+    return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><link rel="stylesheet" href="{vendor}katex.min.css"><style>{CSS}</style></head><body><header><div class="meta">沪教数学教材 · 审阅样稿 · 2026-10-21</div><h1>{title}</h1><p>{subtitle}</p><nav><a href="index.html">10张高清重绘小样</a><a href="images.html">708张图片清单</a><a href="difficulty.html">30题难度校准</a><a href="README.md">说明与复现</a></nav></header><main>{body}<p class="footer">审阅资产不覆盖原图，不改题干与原答案；图片分类与难度量表仍待审定。</p></main><script src="{vendor}katex.min.js"></script><script>document.querySelectorAll('[data-tex]').forEach(e=>katex.render(e.dataset.tex,e,{{displayMode:e.dataset.display==='true',throwOnError:false,strict:'ignore',trust:false}}));</script>{extra}</body></html>'''
 
 
 def build_pages(samples, inventory, ratings, raw):
@@ -189,8 +189,6 @@ def main():
         target=OUT/item['package_path'];target.parent.mkdir(parents=True,exist_ok=True)
         shutil.copy2(ROOT/item['original_path'],target)
     shutil.copytree(ROOT/'outputs/五册教材教参整合/bx1/_shared/vendor-katex',OUT/'assets/vendor-katex',dirs_exist_ok=True)
-    for name in ('site-access.css','site-access.js'):
-        shutil.copy2(ROOT/'outputs/_shared'/name,OUT/'assets'/name)
     ratings,raw=make_ratings();build_pages(samples,inventory,ratings,raw)
     save_json('结构核验.json',{'image_count':len(inventory),'unique_image_paths':len({r['original_path'] for r in inventory}),
       'original_images_untouched':True,'svg_count':len(samples),'rating_count':len(ratings['items']),

@@ -44,21 +44,19 @@ class ReadingFeatureTests(unittest.TestCase):
                         self.assertIsNotNone(analysis.find_parent(class_='answer-body'), sid)
                         self.assertIsNotNone(analysis.find_parent(class_='question'), sid)
 
-    def test_gate_assets_and_student_zips_are_local_and_current(self):
+    def test_student_zips_are_ungated_local_and_current(self):
         for book, sid in self.sections:
             folder = OUT / book / sid
             for edition in ['teacher', 'student']:
                 soup = BeautifulSoup((folder / f'{edition}.html').read_text(encoding='utf-8'), 'html.parser')
-                self.assertEqual(len(soup.select('script[src*="site-access.js"]')), 1, sid)
-                self.assertEqual(len(soup.select('link[href$="site-access.css"]')), 1, sid)
+                self.assertFalse(soup.select('script[src*="site-access.js"],link[href$="site-access.css"]'), sid)
             with zipfile.ZipFile(folder / 'student.zip') as archive:
                 self.assertIsNone(archive.testzip(), sid)
-                self.assertIn('site-access.js', archive.namelist())
-                self.assertIn('site-access.css', archive.namelist())
-                self.assertEqual(archive.read('site-access.js'), (ROOT / 'scripts/site-access.js').read_bytes())
+                self.assertNotIn('site-access.js', archive.namelist())
+                self.assertNotIn('site-access.css', archive.namelist())
                 self.assertEqual(archive.read('book.css'), (ROOT / 'scripts/book.css').read_bytes(), sid)
                 self.assertNotIn('../', archive.read('student.html').decode('utf-8'))
-            for name in ['book.js', 'book.css', 'visual-book.js', 'site-access.js', 'site-access.css']:
+            for name in ['book.js', 'book.css', 'visual-book.js']:
                 self.assertEqual((OUT / book / '_shared' / name).read_bytes(), (ROOT / 'scripts' / name).read_bytes())
 
 

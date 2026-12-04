@@ -7,7 +7,7 @@
   "title": "基本不等式及其应用",
   "section_json": "batch/sections/bx1/bx1-2-3.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-2-3",
-  "fingerprint": "803b92d225e692478643ad356d636c58ec3f74aa9738a731683a7e799d615b9d",
+  "fingerprint": "82327285412e56bdee74e490e79050ffcf117cd54f176c2531316c91ac23d029",
   "status": "rendered",
   "questions": 31,
   "answers": 31,
@@ -169,9 +169,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "ecac90edc35b423ca37690759aa3b6f47127f2a03db22db6e079e4e6a6aadb9f",
-    "student.html": "db60343ee5f2b656ae16e9c72132b2cc0fdb9925eae9cdeb27758287f7adbeac",
-    "student.zip": "c83a1dfa119a9087c99a84790754ebb4dbe6f53106bf42dbf2c4d13a5cd650db",
+    "teacher.html": "09307095f53873b8e54238b616df3f0fc11482377a8e3238b0b508c276f38063",
+    "student.html": "ee75deb7a89fd12a3153bf43ade2d790c0127b4b2af8ef82f3e3bc753931e53f",
+    "student.zip": "04d899498fbcef03ff4bb0a85a6cabbcaac419a2e024d86db3adbe5e11159829",
     "content.json": "56e6ad8393f9bb2eb61e121a07fdea0c06f31b1e3958289aeae45d97de0df517",
     "teacher-guidance.json": "802223ff897dfc17385116a58d98f7c51491b5a188d7f97bdfeb000b07debd39"
   }

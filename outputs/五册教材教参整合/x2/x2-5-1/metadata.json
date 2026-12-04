@@ -7,7 +7,7 @@
   "title": "导数的概念及意义",
   "section_json": "batch/sections/x2/x2-5-1.json",
   "output": "outputs/五册教材教参整合/x2/x2-5-1",
-  "fingerprint": "2aee37f3c55a04ffbc2c7dda46fb5ab41f2c352e2b3be5d111264ea3283cca4d",
+  "fingerprint": "7c613086108f9e31521350ea91afb8bb4d20ec9edf6dddbfd1699c7263284c06",
   "status": "rendered",
   "questions": 20,
   "answers": 20,
@@ -144,9 +144,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "0d7e6c7be07695502168c6058f0aa136a52422d630eb74324a7e17cb0abd117c",
-    "student.html": "3e09db79d71802f56902ccf1ee36f65bbdfc8f7f9c51621ccab9ae1aec153d06",
-    "student.zip": "40c08cc664bf81ae2e6e3cef6f6227f44c25755bb79b846c78ddc194117386f2",
+    "teacher.html": "fbf89b00b7c7d50350af1b393ef3ed0d50fc990f8c6e9921995d76d8db56acca",
+    "student.html": "9c6e7fedef5325ca31a5e483f6d55e0a7fa6f766e2d9ea40819902affa38f067",
+    "student.zip": "2a15a0716366cac0f7dcf16654b93684d92982cc2e524224bd22fecddb95ace5",
     "content.json": "af560c959f4103564ee4290e0130dd6079d48f6410a2bf4943f7035f83e837aa",
     "teacher-guidance.json": "e0932ce98312b62a11f51a2141fce1b63e4d60e1a973bcb25a49d122fa0c0bff"
   }

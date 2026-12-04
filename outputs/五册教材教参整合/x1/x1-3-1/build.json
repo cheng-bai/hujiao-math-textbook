@@ -7,7 +7,7 @@
   "title": "空间向量及其运算",
   "section_json": "batch/sections/x1/x1-3-1.json",
   "output": "outputs/五册教材教参整合/x1/x1-3-1",
-  "fingerprint": "99b0debee84d177d503f72c52fd286c55f8261c3178eae420dc1b763d1cb10b8",
+  "fingerprint": "522faa257f4e97f8a15c7b247f4ec5498acba4b296c787412108e27ada32340c",
   "status": "rendered",
   "questions": 18,
   "answers": 18,
@@ -178,9 +178,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "b6d739d1ee53bb99d745eb086c27d85b3d553320af4a6c42f5a92529ae9f85eb",
-    "student.html": "7777cbbd7eddb21b83c682f78a7a0dd19dc8476cf3ea6fde42fe645f1a6b315b",
-    "student.zip": "7ca6531e4e7096af7b9e96a9c0be5e4829937561352e36ef29ebebd2acb6edc4",
+    "teacher.html": "0713dcbbec962b99cc53e2454114712c81d3a7ed38ba5fe6cd3ae1ce50b99a70",
+    "student.html": "ca4aff480d7cc19454a9decb06f13d3832f8f4d028df14d92a08c0c2ed9b8e8a",
+    "student.zip": "f78020a318b555c908393c8651739d4334c3854e52765c8860798eedbc06587c",
     "content.json": "4b5a3d497cb60b50c1f6da8a5233ef04071a7851e1c505d45ad6a5426338322c",
     "teacher-guidance.json": "64e85bfd745b392353ef35e8db0ec59302e86cff79e3e473f2b01ea17b05ab6f"
   }

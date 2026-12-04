@@ -7,7 +7,7 @@
   "title": "一元线性回归分析",
   "section_json": "batch/sections/x2/x2-8-2.json",
   "output": "outputs/五册教材教参整合/x2/x2-8-2",
-  "fingerprint": "909c03a546eadeeb8946932f3258e496cbb485f7af4d962c8d91d2f3fd832f92",
+  "fingerprint": "7b831d54d8c88b635e3fefc746c74c3080d51fb1f7420c344911b2ed0375343e",
   "status": "rendered",
   "questions": 15,
   "answers": 15,
@@ -158,9 +158,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "52bf94fba8b3eee8da5e94a61c31d3756788fbfcf0f153afd2390bb155be87a6",
-    "student.html": "81adb07c222df75a4996c0222f11a2fadb2a67e17c38454b3fb6ebf759283648",
-    "student.zip": "e29cb4c8901c152586527f0f2658b8bef8f8e2fae1189c3e0d678750d00a2da4",
+    "teacher.html": "9102a6a166a4dcf72b853ae1cfb936c2b7009cc8dac1773b032b6a72642b6dfd",
+    "student.html": "ff36c7c034f04270365a7abd085f08d9bcba195c1ccc485d6e488097a1ab0ab0",
+    "student.zip": "6c6aee526eecf4f2386cb2852508b984823f9abf3be08642561e99d6169e950b",
     "content.json": "7b568d23d2e7347aaa7f92091322632f567a34b51abbae68e79a66de679939c4",
     "teacher-guidance.json": "d22e19d81a34eb801aca02bd9763d5ea97cdc8cbc8127f25ef3c59aec8444b7f"
   }

@@ -7,7 +7,7 @@
   "title": "计数原理在古典概率中的应用",
   "section_json": "batch/sections/x2/x2-6-4.json",
   "output": "outputs/五册教材教参整合/x2/x2-6-4",
-  "fingerprint": "7926246e0ad7d5aa616e48d73f48f3d92e934071fe82f2053aa085b427d3deb4",
+  "fingerprint": "042643bd0f37e9b094c51ed5cb884e0f2e54108edd843eaf3376b4d0c6e9c52c",
   "status": "rendered",
   "questions": 10,
   "answers": 10,
@@ -77,9 +77,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "6c12a890317c7a403cd57eb47969cdf34e3581eea3e25e80fa4ca25b7c34f362",
-    "student.html": "771f7b45ea9d728b8ab8ad5992273012c97270a13214de8e10a3cb827fd16a0e",
-    "student.zip": "2b126b8ff86d2a1afdd6f52bb8fc8a434cfcd1600149a4733791e172314add45",
+    "teacher.html": "653e26074ab39a0a0cccace5a2e83cf12122d249fb6d607910d2f8ae4e3194b8",
+    "student.html": "cc9c0d33f8adb08460114d7f833e20e1196b53f1b3112ef075c051fbf9584656",
+    "student.zip": "c9d0bde0754a0bd4482a2f3532e0381011f268e58c372b1743e643bdeb5574f2",
     "content.json": "0d3019a1b0d35621d5cad27101d664b6cd1cf574506f504d1fca0b2a156e5f63",
     "teacher-guidance.json": "c49429d2d10a4c582b6c9552540c2bebb5f61ace81c69032f6e499e162a5cc5c"
   }

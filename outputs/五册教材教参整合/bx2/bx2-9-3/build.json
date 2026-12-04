@@ -7,7 +7,7 @@
   "title": "实系数一元二次方程",
   "section_json": "batch/sections/bx2/bx2-9-3.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-9-3",
-  "fingerprint": "eda56f659bb2a7d27a750ad46dd8f5054fe5ecc5a271a095e9c04c9ecfe258a1",
+  "fingerprint": "51d40880a0748840d897b730979f870e0d0c91e42596fae4fab5a1538b8897ba",
   "status": "rendered",
   "questions": 14,
   "answers": 14,
@@ -89,9 +89,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "b0b9a11c4af133b5dd45c3004802ac1f75182ae563e585f3cc22e3aeb6e151e6",
-    "student.html": "07acb285a72bb9c24baa347d6ebdeb3f665c2a2e04602d95310e30b0bb045ee7",
-    "student.zip": "456552bd5f6b2e3958a8f09b8f627ef20d431ca964fa511f289287fe523842f8",
+    "teacher.html": "dd3d3bd610e32cd6b6814106c333152f691f780729c369969579db825f73054f",
+    "student.html": "9aca53c5fe640f73f8a216f6036a10b92582705c3d062ed2c1c35c5a7af89aa6",
+    "student.zip": "d79b30d626e289eb543d0c87a7ac206c30a74cadfcdb0a63bbb7b6d1c79647f9",
     "content.json": "1389c9a5ea1315a3db5a44685880d5facd025251e96f862abf445e3dc4596ece",
     "teacher-guidance.json": "51bb8b3f7cce3552a1a4f9a02fce0bed5cacff4151636db0103fcf84e02b5390"
   }

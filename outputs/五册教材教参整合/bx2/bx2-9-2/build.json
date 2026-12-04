@@ -7,7 +7,7 @@
   "title": "复数的几何意义",
   "section_json": "batch/sections/bx2/bx2-9-2.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-9-2",
-  "fingerprint": "35e7d31d24f03a9525ba8176910392dce93b7540bb2ce39c42c8c124a59f118c",
+  "fingerprint": "58e2ef954b5830c5d102506e5cbdef02107ee17ff7eeeda218a0da760ade7896",
   "status": "rendered",
   "questions": 34,
   "answers": 34,
@@ -209,9 +209,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "3dd4149d5bad6d91cf635612fe0f383fe9925a2ebb757f3f08b4d782a4d09289",
-    "student.html": "a728e1871500e38023db1b8fb849e31bf6d67ef041b94eea5f41b74f7baa70c7",
-    "student.zip": "5ecdcdc88d47f447a1e4d16ca4ba55e7f43d4fff37e2404221fd72bb4ccfdff8",
+    "teacher.html": "73619a6163cbdc49b83d4055cf1a58ecc2c8913ae37b3cd5e070fd91c214fb68",
+    "student.html": "c8e7efa34e6394a34eb50345cc5f285fc3ce3a2a9a3e268d03f6f83f535e868d",
+    "student.zip": "912f442f3b789c97df64d26863b51bdbc23aaa3f55b54395b8c3484c45ccba34",
     "content.json": "e6e059a1e74071243f27c716ac8537140629900551a439a1aa913c2e4cba008a",
     "teacher-guidance.json": "9b842bfa61c0ea4cd5d837e176649f0267fb70fc7ce67e1afa5b40205e27433f"
   }

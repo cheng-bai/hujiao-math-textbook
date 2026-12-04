@@ -57,14 +57,9 @@ export default function Volume({ volume }) {
   const [parent, ...resources] = volume.links;
 
   useEffect(() => {
-    const revealChapter = () => {
-      if (/^#volume-chapter-\d+$/.test(location.hash)) {
-        document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
-      }
-    };
-    window.addEventListener("site-access-granted", revealChapter);
-    if (document.documentElement.dataset.accessState === "granted") revealChapter();
-    return () => window.removeEventListener("site-access-granted", revealChapter);
+    if (/^#volume-chapter-\d+$/.test(location.hash)) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
+    }
   }, []);
 
   function jumpChapter(event) {

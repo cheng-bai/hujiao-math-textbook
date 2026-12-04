@@ -7,7 +7,7 @@
   "title": "正弦函数的图像与性质",
   "section_json": "batch/sections/bx2/bx2-7-1.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-7-1",
-  "fingerprint": "af5dbc087417b0f5008ceaae46765078f86ae91c009d362a1ebc82ae42773a8f",
+  "fingerprint": "3bd92899e8b2571b2ffc6b71ed793e09cb415b06cb0a06881529028314503d59",
   "status": "rendered",
   "questions": 37,
   "answers": 37,
@@ -241,9 +241,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "be5d6425d31bd7868885a5bba4698318db16f0f3e712a8c7d1687bb39c89a28a",
-    "student.html": "d59c191de5cd2ea839cf8a920eb5436b46812870d34937153671243d22dfc737",
-    "student.zip": "8ebd4d5a2562b947879289576062207e516e289c17e41cf2e225147c580a74e3",
+    "teacher.html": "29ea99321a220f64c507515a2add67a60ce0f09e24ef6579a2e90e38a99dfdf3",
+    "student.html": "4075ba3810fb5f66be36e04bd5b50780e52e6380d12ebae5ae7812579c5c8bb4",
+    "student.zip": "af2d6491634ac0f4a64b6120627e9a240090ad257d30906375b23edaddd28e80",
     "content.json": "226aa7f2a8f585588dd84393df1567d2506324db86b598c9b58b34a7d643e0b5",
     "teacher-guidance.json": "dad82fdcd09a48e13e17159ca2023811f68558faefe561e2fc0628b969b4cf07"
   }

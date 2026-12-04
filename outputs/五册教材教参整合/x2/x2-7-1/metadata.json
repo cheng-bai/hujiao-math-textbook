@@ -7,7 +7,7 @@
   "title": "条件概率与相关公式",
   "section_json": "batch/sections/x2/x2-7-1.json",
   "output": "outputs/五册教材教参整合/x2/x2-7-1",
-  "fingerprint": "c6a05c3b6f01e9862e4ba463e64cbd37c673feab71435bc6787ff54e05b7cf11",
+  "fingerprint": "4acc4643dc85e4dcd0f06f8fedd43cac4ffa7c2e4a54a732b5257c8a110d80b8",
   "status": "rendered",
   "questions": 20,
   "answers": 20,
@@ -133,9 +133,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "af22577d0b02e3ecb06649706d8b9245f73fee95e617c0b248011a275242a9a8",
-    "student.html": "2ad4b22a39682f832c5a3272db9173d1bff6875630b19f26fff12fbb57efc109",
-    "student.zip": "8c0345679ec2f6ee9e30e376e4d634477cae8a2dee05471bb60acfb93aab9a3d",
+    "teacher.html": "4a00a4ad890eb950ddec7a67a5c69cf2cc8234e0624cc4e093f97a2579455419",
+    "student.html": "5c4c6b394836f49c5f576c70f09bbcb1c79392f8bec29e2bd6af559f16893a4e",
+    "student.zip": "d3f3aeba1c9ccb1ddb3b250b0cbd88127f3f56097f2095a6efab42a1ecc37a86",
     "content.json": "80e6cb7ea0a841d39c10d733269e99f48f5bed092a4518b6f4fc58d84186c86c",
     "teacher-guidance.json": "327b2a404f5efa621466005796ed10282ecca7833230c35e5de90478a76de0b6"
   }

@@ -7,7 +7,7 @@
   "title": "章末阅读、内容提要与复习题",
   "section_json": "batch/sections/x1/x1-chapter-end-2.json",
   "output": "outputs/五册教材教参整合/x1/x1-chapter-end-2",
-  "fingerprint": "9c30a624927cf68c603428ae05414571d637f7686a6be3aaa67528e70f4e62b4",
+  "fingerprint": "ce8c37861825478978ad78b08971d9569339a049a9d13ebbc950b8188ae106c0",
   "status": "rendered",
   "questions": 24,
   "answers": 24,
@@ -40,9 +40,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "0aa5aec8aee5d23b75c57f2c91cf1dcc59684638bdc99d357c4884fb55015520",
-    "student.html": "bdee7b922463fd12af9f02579ac5adaa0efcade6d38947d27cad1958935bfb82",
-    "student.zip": "6fc4cdbed0713fb8301869baff3b2eb65b7fa860086335d1c8b3d8b585ab76c3",
+    "teacher.html": "d1a2aab63f940bb277921204faa8f5691cca2cca6ca47c4cd05bf1e9c38cbc5e",
+    "student.html": "4b70a0f748f5a4fa5c35ab925cb27c8f8dbab2e9be8275126944f9652ac6a973",
+    "student.zip": "533068d47d34c943977521d264529aa5100a12ab458203f401423135a6d9918b",
     "content.json": "11434db90d7b383e5f1e6a7063a5705bb5a68f8fc82721976f76d65aa41cb74c",
     "teacher-guidance.json": "7769805fd643d901f8aca249e7f22f4f5d2d305b4c9ceea50b1c9e7119b2f42b"
   }

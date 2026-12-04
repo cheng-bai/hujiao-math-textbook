@@ -7,7 +7,7 @@
   "title": "数据的获取",
   "section_json": "batch/sections/bx3/bx3-13-2.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-13-2",
-  "fingerprint": "5881bfcaeca9438a50175c7a3b9bc5666faacf4226f3209e18616c2f1fb2d553",
+  "fingerprint": "cba4e26ea12ead089f218e21d6cd4945b34411c86e0d064218e906156bcd84ec",
   "status": "rendered",
   "questions": 10,
   "answers": 10,
@@ -73,9 +73,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "7d2295b3f0c0526bb0e71dbe6799169dfd2d54a67f8cb812678154e437a61b68",
-    "student.html": "a1677878a8d58d3db84b745d87e2d91e2ecb8fc322c3188bf79704d83b696ef2",
-    "student.zip": "9d9304dd4a5db430aa98b3b4212ff6415a748342d499be1514741cfe5c79119e",
+    "teacher.html": "00c5554e1ab0fa082cf0ef8ff6c17508af2ea576b150ac191220a0d176d73276",
+    "student.html": "adbe7c448e2cb304d50cdc1dae283e2a88436e5f1f7e661649211673642f93d5",
+    "student.zip": "d7c8f512a9e4e3e82ff2d6a93aea063587947cc79e5bb8a486ab0d0cc3c65be7",
     "content.json": "87af77e66bf020053e3458547afe91aceabe80e2eacbb6a723484ba511937c15",
     "teacher-guidance.json": "c3626850b7149fa33d62e1b3cf86ab1eca338147ea681ebfa018a010b156314e"
   }

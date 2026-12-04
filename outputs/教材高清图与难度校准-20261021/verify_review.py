@@ -77,7 +77,6 @@ font_urls = re.findall(r'url\(["\']?([^"\')]+)', css.read_text(encoding='utf-8')
 assert font_urls
 for url in font_urls:
     check_local(css.parent, url)
-assert (HERE/'assets/site-access.js').is_file()
 print(json.dumps({'source_images':len(inventory), 'unique_source_images':len({x['original_path'] for x in inventory}),
                   'svg_samples':len(samples), 'calibration_questions':len(ratings['items']),
                   'eligible_initial_agreement':'22/26', 'freeze_status':ratings['freeze_status'],

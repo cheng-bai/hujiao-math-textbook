@@ -7,7 +7,7 @@
   "title": "反函数",
   "section_json": "batch/sections/bx1/bx1-5-4.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-5-4",
-  "fingerprint": "da1b22ab6e1b756fea350e7c25e7c0008e4e2a4ec66d2d1c53efe9e5dd2a7369",
+  "fingerprint": "31800d41ec1ba778095296bf8dad3fa187cc3d4a3885667f2de42453ea8e1465",
   "status": "rendered",
   "questions": 15,
   "answers": 15,
@@ -108,9 +108,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "8e2030de95dcf442cc9e3cd8eaf32599181f065b72bfacc79734a6b3d2622e9a",
-    "student.html": "e086dbea8d4324dcbf41aa8806d19ed47a443c76519e9f0d6ac2fd37ed01867b",
-    "student.zip": "4da292aaf137f14c36769d5ff4e6effc296017f5f446b3d86e930dcf834ba3ac",
+    "teacher.html": "efaf6803f953bc9e193d6302f5ababe6113bbd267bf4396f966069c7ce9451a9",
+    "student.html": "71644a184341c252eaa6365dd33e5d866bd58443d0594e9296c665fca0e63540",
+    "student.zip": "7d5653c13e1fba2e110c02cf42a27ba48de0f0396447818d6a629dde204ae914",
     "content.json": "5d9a6a47b2c9d534c385658fb1651564f1f870d20e0ecce17e08750fb8f9076f",
     "teacher-guidance.json": "e5bcf3efd524079d141e7e47af356b729366804406a44b19de56c1094d7eb53a"
   }

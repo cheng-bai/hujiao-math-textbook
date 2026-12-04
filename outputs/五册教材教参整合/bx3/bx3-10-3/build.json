@@ -7,7 +7,7 @@
   "title": "直线与平面的位置关系",
   "section_json": "batch/sections/bx3/bx3-10-3.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-10-3",
-  "fingerprint": "763c70d4a17351fee1e18c8146f567a8f7a4c6ed70b87acfff744823cec6e207",
+  "fingerprint": "14628b9071489837f995c3a40f1f8db0f8ad53c101f3213ba598a1bf89b1c12b",
   "status": "rendered",
   "questions": 39,
   "answers": 39,
@@ -301,9 +301,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "7d59b6f655cdca8e0089bfe37fc112d94b8208ada351ab2348048b28595c740e",
-    "student.html": "0888e2caa497134e22bf5db672d7cb25de89aa68e73d7aaffa653bfa713ed75c",
-    "student.zip": "07f39158c8c4e6b5f8e48434ac080a105edda5f56734e3d0293c8f501fdff43b",
+    "teacher.html": "a8395d5487a5036f71fbc3a15ab365b483987e4977d3c8477cc9ae915a813f85",
+    "student.html": "6e300e7049ee92fd5310b9c0edf0c5c9750c712a2bd5fde4b42fcf0c1c393c70",
+    "student.zip": "7a22dd2333f082e765abd6f1aaf624636c7883ac87bd5c1a8ea8f3abefbdc415",
     "content.json": "0ea02ab6608a5135849d3b830badbd121e2029159564f892354918825efddf31",
     "teacher-guidance.json": "a30f88efebfa0109336a89918529e1623430d6abe5642cdfdb70ce4c44c0e147"
   }

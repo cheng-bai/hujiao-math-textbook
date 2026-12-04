@@ -7,7 +7,7 @@
   "title": "导数的运算",
   "section_json": "batch/sections/x2/x2-5-2.json",
   "output": "outputs/五册教材教参整合/x2/x2-5-2",
-  "fingerprint": "9ea9cc23a95182f2052b1cf57d8131e2a698c329eca9c55cf35093af7f2f8fff",
+  "fingerprint": "50993a3a81fc05c162916b8fe00c4a2ed7216ddc23dbaadc28d3c769a2e3952f",
   "status": "rendered",
   "questions": 37,
   "answers": 37,
@@ -161,9 +161,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "6c1f5edb885c850db8a87bd24dbda525d17b047b728682a9a9f0858b1fad4259",
-    "student.html": "608d4dda04db70da592237c77ee3b5a12f536ca8dab116a29922bf808fd5d5bc",
-    "student.zip": "4212e37c39be3179663abf857bd32491c0300b91874f3d3eed242b13ddaa02a9",
+    "teacher.html": "486621e4e4127f214e59b6e3f2a1ba344b04996139a755ff30ce1d112da22bc0",
+    "student.html": "3046160575a4cf6c31876694708e4288b084fbfcee051749b221fcd1b26ea70e",
+    "student.zip": "379fd5a00667890cc4bc7e4d7a005b30d3dc106bd810f8aa1a79a99c5d6a36df",
     "content.json": "baca2430776e7ad979faeb3a87d42c25dce6170a0421f1b19f02e151ecb97d56",
     "teacher-guidance.json": "e8e7e213f8450468794e483e82cc11cd0ba3efcf9fb6cc8d749d77f845653a5b"
   }

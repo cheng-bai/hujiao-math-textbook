@@ -7,7 +7,7 @@
   "title": "常用逻辑用语",
   "section_json": "batch/sections/bx1/bx1-1-2.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-1-2",
-  "fingerprint": "3963c71bf89ea136c2a8e850c38182780598af9c3c25840bfe63d9a39507775f",
+  "fingerprint": "25d89f0110e13916ab2f3de96c4d0afbaad57b613a3d0eff3aa5df7f71978cd6",
   "status": "rendered",
   "questions": 24,
   "answers": 24,
@@ -137,9 +137,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "db57846053b18b8255c130aa7798157c5dcabd2cb909d2726c4af275213d7f73",
-    "student.html": "c7989197cf34e3a68633e8a3162ba9d45004d9c60899f795812d450a1b84e408",
-    "student.zip": "ffa829306c82a447754e8f450f0f710f96b37610ffb344e82b7adfdd15d670cf",
+    "teacher.html": "d9f87b2984b7220c71f20b9f3262f67c2e4231626fc9a0b63eaa71f24a6f7190",
+    "student.html": "c405ef1d43e628458ab2f452f1c3f551f7339c2f4cd6a1c499d87356fbfb54e1",
+    "student.zip": "ec6d170d4245db3778c0507052df6558fab9de9e11d1f15930e9956b2f9e59cc",
     "content.json": "91c3b65c53775f9d7d1603fbd617182291348dd859049c80cb4d2c674e939503",
     "teacher-guidance.json": "ed207c5a9adbd70675e4aeb866aff1752617be2260100bf3bd78243107658cc3"
   }

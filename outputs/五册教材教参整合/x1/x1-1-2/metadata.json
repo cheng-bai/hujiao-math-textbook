@@ -7,7 +7,7 @@
   "title": "直线的方程",
   "section_json": "batch/sections/x1/x1-1-2.json",
   "output": "outputs/五册教材教参整合/x1/x1-1-2",
-  "fingerprint": "791886b527bd43f5fb3e71bc0378f34973d6601734bdefb89754fc5973acc5f5",
+  "fingerprint": "3810aa539091017962e02e684af6ea0c1f4e71db0212bc0068b38f2a8b5095e9",
   "status": "rendered",
   "questions": 49,
   "answers": 49,
@@ -215,9 +215,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "c8377457d32ba7863dd1583bb563f7f3a0bb1db3397b6346fece404ece663c55",
-    "student.html": "a6d5bd6a5ccdf949d0a28fc5700611445d40d3180a79b877611fe6dff5d10f18",
-    "student.zip": "6373a19e65f45e2ba9774915971100bbc8fdc5efec5924435c8122f39f291b6a",
+    "teacher.html": "bbde290603e389beb93cdffc6a86126a7670e3ef4738cf313288617ad65bd378",
+    "student.html": "25d7fd205d936804e30ef4d3822a19afea4cdfa745ead7b9abcb2678c9521ae7",
+    "student.zip": "f11c9633ec7facab3c79355453c13ae6211daccc04ebe0b0d326c1585adb8ee7",
     "content.json": "687749383b0da28e5e623b611f6e6f4d665409eb193098c66caa1ef555323e57",
     "teacher-guidance.json": "4e25f642763c4f7d6f2bc410482ca93a7bae7d3883cbb3a8eb55a4ca0b36e752"
   }

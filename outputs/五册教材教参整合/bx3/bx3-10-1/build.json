@@ -7,7 +7,7 @@
   "title": "平面及其基本性质",
   "section_json": "batch/sections/bx3/bx3-10-1.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-10-1",
-  "fingerprint": "7cda9c38712c891e4a336eaddb5a2fb587325ffc412f2f1e4362a74fdd28e505",
+  "fingerprint": "895373cefc308d2c18aaa866ccef4be48ad49d81b1b8acfdc6f358f9a4e4de26",
   "status": "rendered",
   "questions": 29,
   "answers": 29,
@@ -267,9 +267,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "6aaecf5f6c0b0e2c803f6fc3f785a569f26c2857d9c4023a4b8f373625a07c56",
-    "student.html": "591f6de76371d1745c452bf0056bf46276743edaac5d82e4bbca430a04d4c429",
-    "student.zip": "015603bc803fcf6e386c2b15e56f4ca493cd324a80273d80b43f5a5562e4bc3c",
+    "teacher.html": "05b74b6731176a20af1f53a70189d29c7ce7ca563e737e9b66717bd947599c9b",
+    "student.html": "a465bba7489f23a392edda0401280e7085ee3259c1674eb046b2f9d844e0f589",
+    "student.zip": "06305c4b0c252fa526b26a2cd7005d0abe104c32a3cb1dbfa64c46c731dea032",
     "content.json": "507ad02d4e091fcbe7ab920060010b4eac6511b61c6c58e3c8a93f9ff851128e",
     "teacher-guidance.json": "0005a1595d0fdb46b4ddba6901433c25de09c8900ef31bfc6eca9362d571f97f"
   }

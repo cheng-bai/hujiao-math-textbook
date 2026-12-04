@@ -7,7 +7,7 @@
   "title": "等式与不等式的性质",
   "section_json": "batch/sections/bx1/bx1-2-1.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-2-1",
-  "fingerprint": "05eb9ca1d60f64bdf826800f6fc38018e2cc6f316f6ff4b09e53eafa6f831e29",
+  "fingerprint": "5751ee25f9b0c31754fca32c0ed537cf920f34c519f67734e62a1f57d99063bb",
   "status": "rendered",
   "questions": 46,
   "answers": 46,
@@ -234,9 +234,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "a70cb1040d8954a5308f713e49bbc4a6e49bf2a4a87e8d2f9c19e55c433a5fce",
-    "student.html": "ad0f69d31d86a9ffe33183b5fd6512f0e1cdb00d68990fcccf0ac51b4271014a",
-    "student.zip": "fe78218cdb98d8ea63bd9fcf56244015a3017b8b940b7720637168c8901bb3fb",
+    "teacher.html": "539905962d081fe8c3288e536303e1e433bb4da138a883d28875b4c9ccb10e4c",
+    "student.html": "016b6c08ac8991d1a6bc0b86fb0a996eef7c11cf13e99f154fc75e8f9283ce00",
+    "student.zip": "8838c25a25ad44e7590d5ab25f2bac3d01de13b3901e60135c2f9bca3aab4878",
     "content.json": "d691b465ab247459284ef14af13d45e4a53f6bac06494a233286d0462ec6ed61",
     "teacher-guidance.json": "c51889c9384bcaaf6ef3e12d473dfe6f00b27a58ea4ca8da4fd5fef84f1f16c8"
   }

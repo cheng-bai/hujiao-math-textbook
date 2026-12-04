@@ -123,10 +123,8 @@ class CurriculumPageTest(unittest.TestCase):
                     curriculum_page.render(self.assets / 'source.md')
             for filename in ('reader.js', 'reviewed.md', 'build.json'):
                 self.assertEqual((assets / filename).read_bytes(), (self.assets / filename).read_bytes(), filename)
-            # The shared access script may acquire a cache key after an existing page was built.
-            normalize = lambda page: re.sub(r'(site-access\.js)(?:\?v=[a-f0-9]+)?', r'\1', page)
-            self.assertEqual(normalize((output / 'curriculum-2025.html').read_text(encoding='utf-8')),
-                             normalize((OUTPUT / 'curriculum-2025.html').read_text(encoding='utf-8')))
+            self.assertEqual((output / 'curriculum-2025.html').read_bytes(),
+                             (OUTPUT / 'curriculum-2025.html').read_bytes())
             self.assertTrue(all((assets / name).is_file() for name in self.build['images']))
 
 

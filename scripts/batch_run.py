@@ -12,7 +12,6 @@ import json
 import re
 import time
 import traceback
-from site_access import install_project_pages
 from portal_index import render_portal_index
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,7 +42,7 @@ def jobs(catalog, book_ids=None):
 def fingerprint(path):
     digest = hashlib.sha256(path.read_bytes())
     for name in ['batch_render.py', 'batch_validate.py', 'book.css', 'book.js', 'build_sample.py',
-                 'site_access.py', 'site-access.css', 'site-access.js', 'example_guidance.py']:
+                 'example_guidance.py']:
         dependency = ROOT / 'scripts' / name
         if dependency.is_file():
             digest.update(name.encode())
@@ -196,7 +195,6 @@ def write_portal(catalog):
 批量脚本与恢复命令见项目 `batch/README.md`。不依赖聊天中保留全书上下文，不创建后台计划任务。
 '''
     (OUTPUT / '交付与核验说明.md').write_text(notes, encoding='utf-8')
-    install_project_pages()
     return summary
 
 

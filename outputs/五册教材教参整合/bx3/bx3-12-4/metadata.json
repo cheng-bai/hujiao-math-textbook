@@ -7,7 +7,7 @@
   "title": "随机事件的独立性",
   "section_json": "batch/sections/bx3/bx3-12-4.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-12-4",
-  "fingerprint": "19b914a42f26e0d773fe26bc7664753869272511f4a242fbdbc0384b039954a9",
+  "fingerprint": "365e69b2c9312138c50a77ceac6be49d8604573fd106c856410642a983f32f30",
   "status": "rendered",
   "questions": 17,
   "answers": 17,
@@ -65,9 +65,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "1299adae7eec94e310acf5b1f8fa9f4b7744a187f603efb159f6f6b57b883b07",
-    "student.html": "44e7c8efc4c437fb20473ae130045e5de05ee95ca84cfcd295d899c54a26492d",
-    "student.zip": "3b42d951aa3e7a943db3a7191a5fd32d9a13b2b81200bfd74c705e0956597203",
+    "teacher.html": "9af302b3054e728a0929119d26ffc5ce6d38796141549232d7a2a146bb9fda00",
+    "student.html": "d9ce4e1b5565d7ee6b6303ba924523c677ebde3df2bb72ab5254bf3d4970f1d3",
+    "student.zip": "2ed2e4e3a28d533c3be2d696d3c0df4caa124e9d4d61d9d5bb900c1cdb3e7b5b",
     "content.json": "60698edd735eb5c669423512a040b675b648e313c8c32b8964a097925d395dea",
     "teacher-guidance.json": "dd00e82f107a3e40e6e30b014b202c5f5e732f8f246437d321c23a1dd2d76d48"
   }

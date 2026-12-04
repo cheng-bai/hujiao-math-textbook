@@ -7,7 +7,7 @@
   "title": "函数的应用",
   "section_json": "batch/sections/bx1/bx1-5-3.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-5-3",
-  "fingerprint": "c1155df724524c308da19e2b1fde1b331893a4438e959f85cdb0a405db9f60e5",
+  "fingerprint": "f35926061499468b1b1b44186b992d007af5fb28fff52cb902bbe730fe8f5694",
   "status": "rendered",
   "questions": 22,
   "answers": 22,
@@ -185,9 +185,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "1ca20e13a8a4e5f27a470b653d16a18b8bbd2db17a1d11888573829bd420cb17",
-    "student.html": "9f630488912fc66d3c4f946d594763690ee2c442b23042de76d419f5bb02ab75",
-    "student.zip": "a992a3352cb7140899620d84602058438d453e9d4f159f5afb1602d74b227492",
+    "teacher.html": "5f120bdc8fb97f54b15c0a407912e9b255c9aaf14c22743c47243d58d7551c92",
+    "student.html": "64745c546c75f5baef6fab59d975a99424948684e9f23cf72e752d065f05b3a9",
+    "student.zip": "f02abfcd632f15c5631c3c9c6fce467ac8e543bb908226076a02e9e7bb77c84f",
     "content.json": "6cff303a8a816a502980f52433025c5d64515dbd101bad3167a93bef0ee69ae0",
     "teacher-guidance.json": "7ce819ccb1297e707fb956ba10a3b833810c38a93677284f10d020709afa9dad"
   }

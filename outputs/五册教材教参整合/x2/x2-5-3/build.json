@@ -7,7 +7,7 @@
   "title": "导数的应用",
   "section_json": "batch/sections/x2/x2-5-3.json",
   "output": "outputs/五册教材教参整合/x2/x2-5-3",
-  "fingerprint": "67596052ce7e9087f91e1cf782e15dc91bb4cb6b9e556ad02f02d5a6cdd742b5",
+  "fingerprint": "a7f32c089b910dd02b26c8d16d000d0fe3f1515f3c590f108bcbc5edccb1b433",
   "status": "rendered",
   "questions": 35,
   "answers": 35,
@@ -259,9 +259,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "ca0c16244656fd86b2dc9a3555df22c8a89e0367f5ebb5e887d3444758cc17dc",
-    "student.html": "4251f4ee5a450b7381bed46a56be6a9f7742624c59d2d28dd004d5e81725e612",
-    "student.zip": "50d5e21a00fb77a71fa09bd2f524c2481f3c761f8c5aab2f0170e17f73067a3f",
+    "teacher.html": "9cb68b9582d85844b31d027fdda04ecadc06257cd98dc233a2924cbe52a16503",
+    "student.html": "1cadfaca76ad10ffc112405b13c35f269c7ba0d5b750f714071245689cdedb9f",
+    "student.zip": "a54e2fafc7081bf43cd97e69968b5888966f396c689b06edd32a21274c050528",
     "content.json": "5f1d4e9956d5ac5aeb2899a88a3afb800bc1d4da741ccab7419967e4d38bdb3b",
     "teacher-guidance.json": "7f6c03a3ce6f89520b49ff0e23eb1f6ed2fe119a84d9dbe84c81240bb83df913"
   }

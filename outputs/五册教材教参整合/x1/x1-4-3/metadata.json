@@ -7,7 +7,7 @@
   "title": "数列",
   "section_json": "batch/sections/x1/x1-4-3.json",
   "output": "outputs/五册教材教参整合/x1/x1-4-3",
-  "fingerprint": "f48928832c6afba2e428dc3b3b5f45e362a02ef99ffed3ec343b2ec4556c590e",
+  "fingerprint": "14ae685948bf0d1c63a777ee2d55c24e26519ad4fa5bb4047c6078b102f69ee4",
   "status": "rendered",
   "questions": 23,
   "answers": 23,
@@ -138,9 +138,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "784505003b1c2963c5e6d484b7c2b9fb90068e059d50030660709904485325d3",
-    "student.html": "7f2d9ff9b6dbf5a6b5b50e620f3be662d60df91de5978c1f90462f70da8eb4bb",
-    "student.zip": "f1540edf5b735f7afb65e2cf79eb9f62e390dd48996a90315c8700882aee373c",
+    "teacher.html": "046f6dab364a63afbd688ec7266a061dece86dcb52a3bd86b31c678366d773f5",
+    "student.html": "ce2e3e748adcf772a38772d0092b95c892d5dc35b57822f2ba8666a2a0f81d6f",
+    "student.zip": "31b60d92bfb90ecb6bd4e42869f0921dfd10125f612fa8c932e1546600f8d725",
     "content.json": "d7e65ab08bbdfc6d185c318056b52153b3ddfbcc511548429bf50b9ed4170114",
     "teacher-guidance.json": "9c93a83d1566b5ba4ffbe089dd47c08aabddac2581c13983f4f8e7e316731345"
   }

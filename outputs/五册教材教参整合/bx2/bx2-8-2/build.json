@@ -7,7 +7,7 @@
   "title": "向量的数量积",
   "section_json": "batch/sections/bx2/bx2-8-2.json",
   "output": "outputs/五册教材教参整合/bx2/bx2-8-2",
-  "fingerprint": "92a16ea8ccb9666bad6652743de6c4b70020b2c60202c9ce240a0174078e76e0",
+  "fingerprint": "9e480ab04468dce6d2c9897489f98b569ed4ff7acf6dfe91d11e174f52cf5450",
   "status": "rendered",
   "questions": 32,
   "answers": 32,
@@ -83,9 +83,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "c7be49c77a081800fc127e7909d44183b8722a69d2a1e287611cb31f4ed0adf7",
-    "student.html": "42548775d921d8ba6eb4f27adf7362fe899ddcd3c75254934635cca9ce903a88",
-    "student.zip": "d268f392379af982866bd1b621cde45554aed1238ab34105351dfe542997396a",
+    "teacher.html": "f5b3b87c9fd7e2beac660c88952f3571589d20d3a8980cfe8c550496681812b6",
+    "student.html": "ee62428c899a177bca2737684f4c9a5c01f14e57cda886b8c2b2d2ead3defbb6",
+    "student.zip": "ddbbd1172ec7263dcda01121a4155fa2c59d2242422fc66b9365c1e9a3ee3d59",
     "content.json": "b898cec15888cb1ac151c382170b1b115f522f6584cf240cd04dd2e1a0d5f96e",
     "teacher-guidance.json": "7769805fd643d901f8aca249e7f22f4f5d2d305b4c9ceea50b1c9e7119b2f42b"
   }

@@ -7,7 +7,7 @@
   "title": "柱体",
   "section_json": "batch/sections/bx3/bx3-11-1.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-11-1",
-  "fingerprint": "396ff472c8763d649ffbfec90c3100631931b851fc2d4ef6d385824d41b0c612",
+  "fingerprint": "965bd311b2f32836b18a59971c9fe28091bf09c607a828c609b73bcdc4383103",
   "status": "rendered",
   "questions": 24,
   "answers": 24,
@@ -173,9 +173,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "2292586fe190f90222613b5ae4cde067460677a61f141d5844e5bc35897f3d91",
-    "student.html": "2253bbd17e7b9b1f7b1eaa05cc875f7be76d64630e87a910ffaa9a361d54a90b",
-    "student.zip": "fe6e2d2419aab6bf09ffef2881ef6e42e19e641abc407faab8b50bed9d84e2e9",
+    "teacher.html": "fbd254d0bc9eb425c8dbb90916b071a4be2e21d046f78c082175e07e66146009",
+    "student.html": "b29be8dd024be37af880f5749fb73f7636eb51769f9503de249003a02c5e6e4a",
+    "student.zip": "7aa6879ad814f6fc975da98c6c77308951e044984944b3be134a4be21cb3d08b",
     "content.json": "7d24e09bd1fa5c7d70f6c9c22f65aaed9552f543a05653ef432ded94d8c0b181",
     "teacher-guidance.json": "8febd13e2fdbebc4984549c36a9a86cfca60e968f33b28936ce0115fa6964277"
   }

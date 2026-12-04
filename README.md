@@ -2,7 +2,7 @@
 
 五册高中数学教材、教参整合阅读网站，包含教师版与独立学生版、答案显隐、模块化打印、可视化资源与编排工具。
 
-**仓库包含可直接使用的完整预构建网站，不需要 Codex、API Key、注册、数据库或在线公式服务。现有网页使用一个共享访问口令，不是真正的账号认证。**
+**仓库包含可直接打开的完整预构建网站，不需要访问口令、Codex、API Key、注册、数据库或在线公式服务。**
 
 [在线阅读](https://cheng-bai.github.io/hujiao-math-textbook/) · [源码仓库](https://github.com/cheng-bai/hujiao-math-textbook) · [持续检查](https://github.com/cheng-bai/hujiao-math-textbook/actions/workflows/ci.yml)
 
@@ -54,12 +54,6 @@ macOS / Linux 通常使用 `python3 serve.py`。Windows 可双击 `start.bat`；
 
 教师版与答案本身在此仓库中公开可见，不能将公开仓库作为考试保密系统。单独分发学生材料时，请使用对应学生 ZIP。
 
-### 简易口令入口
-
-教材目录、教师/学生阅读页和独立学生 ZIP 均使用共享口令入口。通过后仅在当前浏览器标签页保存通过标记，不保存用户输入的口令；可以点击“锁定入口”再次要求输入。口令配置位于 `scripts/site-access.js`，更改后重建章节并执行 `python scripts/site_access.py` 同步其他页面。
-
-**这是前端门禁，不是账号认证。** 口令与校验程序在公开源码中可见，也可被浏览器绕过；教材原始文件、ZIP 和封存可视化文件仍是公开资源。知道共享口令的人具有相同入口权限，学生 ZIP 不含答案，但口令不能区分教师和学生。未来如需真正限制访问，应迁移到服务端认证并保护内容文件，不能仅隐藏网页。关闭或禁用存储时，可能每页都需重新输入；建议使用本地服务器或 HTTPS 网站获得稳定体验。
-
 长题若超出一整页，会允许续页；不会通过缩成不可读字号或删除题目来保证“绝不跨页”。不同浏览器、纸张与打印缩放可能改变分页。
 
 ## 开发与重建
@@ -83,9 +77,6 @@ python scripts/batch_render.py --section batch/sections/x1/x1-2-3.json --force
 
 # 从已编辑底稿重建五册网页及学生下载包
 python scripts/batch_render.py --catalog batch/manifests/catalog.json --force
-
-# 为目录和其他第一方页面安装/补齐门禁（不改封存资源包）
-python scripts/site_access.py
 
 # 检查全部公开文件的路径、资源和学生ZIP
 python scripts/check_release.py

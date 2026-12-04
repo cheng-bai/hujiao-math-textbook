@@ -7,7 +7,7 @@
   "title": "幂与指数",
   "section_json": "batch/sections/bx1/bx1-3-1.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-3-1",
-  "fingerprint": "9273052c3dbf820348e8b62754871ee88d4e0c88799e685e91b99f95f2b704c8",
+  "fingerprint": "0796e4087357a55f6802ce3ece87e8f9f780eebfc20e25ea4ff8baa6a657b06c",
   "status": "rendered",
   "questions": 22,
   "answers": 22,
@@ -109,9 +109,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "a8e9afca62d840fb4b40a039e5b275eed68194dd93490a70023b38db89937239",
-    "student.html": "de28b7c7bb3629fc1c38e16446397cfe68e85991a911f27d6663e803bd00a2ce",
-    "student.zip": "d2baf0a541fec58205edfc26cc444bd8ee135dd0d8901f1753fc77a6a2f2efc8",
+    "teacher.html": "2bf1b1f1b003538286164ca9eaf9f7f0670988d24f965e7734570046e6067a9c",
+    "student.html": "a67a96e2c3a4b1ac5399c75880422e7c1fa1cae023572ebdebe124c00c417831",
+    "student.zip": "f8bcbbffb784f9630d089cc0001c8ca4d86ae8790daaec3c490f694b1cb758c8",
     "content.json": "e98c4e200ad90b5428e16885517bca1942e59a475c1047550012bd01c2d9d8e9",
     "teacher-guidance.json": "ac0e14e7539f8234e0bdb3b1e523eaa315f21ec30e9828eef7d97b18a4df1b32"
   }

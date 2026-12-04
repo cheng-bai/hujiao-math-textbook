@@ -7,7 +7,7 @@
   "title": "频率与概率",
   "section_json": "batch/sections/bx3/bx3-12-3.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-12-3",
-  "fingerprint": "77abf7012714838141241831bdbea774d74975a1af6e348f62d81f82e255cee1",
+  "fingerprint": "c57f9dcde9a39ec755cc0d1b980babcc0bbc9a5fddb8189c6f5063f7d06083d3",
   "status": "rendered",
   "questions": 7,
   "answers": 7,
@@ -54,9 +54,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "cfbab50d97332737b5bc23d9f66d26b4865f88cd3b519c790100f408380dcf53",
-    "student.html": "e079b7d414a174a7673b98028cc60465f466bb7f261e8d79a128da2adcdbdb1f",
-    "student.zip": "c3d4cd16f06b651a346f1dbecf4a00ef75f694bef09d1b2fc29ea7bc76d5b6ec",
+    "teacher.html": "c8747942eb365f16907e6cb01a77fe41155f76b56757121527f5b573cf430444",
+    "student.html": "96959f34e20d0ccf669e5758b67ac42af0d0e4bfedb1dc95e55e91f1b4df03d3",
+    "student.zip": "e88b0ed1f68f586199e379c3eadabfdf8a40d2feb28d407d36ded1b6582233cc",
     "content.json": "2e07dc1a03490d258757da1ac2f522f3f59daf40d92cbfa1851732eba19b3d58",
     "teacher-guidance.json": "0298f94a5380b67508c648290f198f81228271b426cd1c06e1482d211fef083a"
   }

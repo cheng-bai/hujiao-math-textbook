@@ -7,7 +7,7 @@
   "title": "球",
   "section_json": "batch/sections/bx3/bx3-11-4.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-11-4",
-  "fingerprint": "bcea18109ef52840f16be5de8d36e6ab70cbf6e3bde19ac7b1e815f2f201e672",
+  "fingerprint": "23a626b64d765f157024143304511834ae83cd964dd1e0725be320c2b5ec74a7",
   "status": "rendered",
   "questions": 19,
   "answers": 19,
@@ -156,9 +156,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "cb36bb366130831fbac7d4dd8eac3645197556ee8dad54424223a757411bfac4",
-    "student.html": "698d9385fabec775825563fc5946efdd3dc34e6d40288c91656e198095764936",
-    "student.zip": "1f0bb3bdc712e392d4273dcb22bcd064b182e389156d34ab19c09681669f91b4",
+    "teacher.html": "1aadf4a1c91f11959442fd1e9a91be6d433606463c5c07a4a45f380f8308c8dd",
+    "student.html": "7ca91e4f83a3292593e05d607d447e4046a70084f6d9c28610aea60de8c90a54",
+    "student.zip": "d79d6cf337f47b88fab462022de21699a21902077bc74facf296740193751ba9",
     "content.json": "a1c37a7b8b03c761572aeee4c49d962eefb637faa78ede34bcdca17f0d0568fe",
     "teacher-guidance.json": "81316eab5f42d12e40394a63a0875e5fbabb16c369c99dd668216885bd225008"
   }

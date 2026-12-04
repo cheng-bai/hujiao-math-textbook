@@ -7,7 +7,7 @@
   "title": "直线与直线的位置关系",
   "section_json": "batch/sections/bx3/bx3-10-2.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-10-2",
-  "fingerprint": "c123613bf850170d92f7de5a464f13c1432ff57b5f183bf613b84e6fa9dd5eab",
+  "fingerprint": "397b7e60923c607bb3975517bbbb255e390ba869c9aaa3d54eeffe25a66da478",
   "status": "rendered",
   "questions": 26,
   "answers": 26,
@@ -292,9 +292,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "dcf5ad44e28623ee14a42a17c55b6a8d502c886d90b8c51575593858a4bf741e",
-    "student.html": "68dee2e6021e81925c4dcfc11803e14b0b5b3468dec576bff5014d1a7ef299f6",
-    "student.zip": "55bd0afae31a1e4ade08310c61fcaf877f8987ef37c754ec3129cffecefe7529",
+    "teacher.html": "fbd3d82500c646a53489801753b975a709fac56c2e7c6d7a85fc34f171c2af6e",
+    "student.html": "5957bb06698b7395b605e557d8c38dcfdc70df9ffd34210480e0dbfc481624c8",
+    "student.zip": "becebb0091759ea84ee32e66b6a96b6535e77f988aff732a8cf0ce580bb20f7a",
     "content.json": "5e78724673ee0b22bdc120f554e4c414ecd076bee11314e9dcc08dba80bf50e7",
     "teacher-guidance.json": "8d5e45e7879019179fd4eb63a48d3e404d5e1b0b8860d020c06fe3bf0a7a40a4"
   }

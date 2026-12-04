@@ -7,7 +7,7 @@
   "title": "直线的倾斜角与斜率",
   "section_json": "batch/sections/x1/x1-1-1.json",
   "output": "outputs/五册教材教参整合/x1/x1-1-1",
-  "fingerprint": "41f4abbda1182644a192585b858287b68d14f648e81bdf583591e56163c4b6e2",
+  "fingerprint": "f8e698c4f81617093c9e2fa31dc6966126188d55f956655ab4bde91bf782a37b",
   "status": "rendered",
   "questions": 14,
   "answers": 14,
@@ -133,9 +133,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "3e893e9318f0bfd3880de037ea4d9ab4ae05c82f09de9629097367d88e7e6e6c",
-    "student.html": "f2e130426bc6f868c69ba9f4daac3af325215c8483fada6fc337ac67d1b9cac2",
-    "student.zip": "57205e4c7fca6cd5d88b377986111de5c311e5e6d24cbe82a09e12962db8b81e",
+    "teacher.html": "240910a8e32ac76aa535f19e0f48a452d9c724789bafd747fb7bf881c2af96b4",
+    "student.html": "2de208180d154f809edd0bfb11102f0a9cd718e729d622f0ce7793a1313193c1",
+    "student.zip": "48ad8630b09f6347b3a77b1ed4eeeab2e690cd2164d2100d7ed6271d9fb2a4db",
     "content.json": "d5aea3d3c0937f1e4598124718b5ea4f0ceb690046af238c057e7fb57eab19a5",
     "teacher-guidance.json": "e5c0fa301b4ffc1ebf9b255a89c4d5ad232cd4195458b0995fc2266bb88434f7"
   }

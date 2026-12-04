@@ -7,7 +7,7 @@
   "title": "函数的基本性质",
   "section_json": "batch/sections/bx1/bx1-5-2.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-5-2",
-  "fingerprint": "683910422ab3ccacb51c9284dab06b1999e174776d16d9ba91df0a1e532da991",
+  "fingerprint": "0f5f39e73f545a852805b761a2be1d052bf88c5f90ac255443f2c13cdee47670",
   "status": "rendered",
   "questions": 43,
   "answers": 43,
@@ -231,9 +231,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "8b90c90a033ead18b2dad8bdbde8811468872a6e958ba49f44bc183bdfed9ed8",
-    "student.html": "49fefdb3ae1b686c9aed2233508bcc3ec9a0b57c0cb32c6fa867382a2c7a28bd",
-    "student.zip": "70680bc9785859315bce66c73a395ffacab9c871c7c71817108cd465600ee225",
+    "teacher.html": "fef64babe3d208edc08982b5f9c2ea7b70ea6c2b736e081745d3cb4bfadd720f",
+    "student.html": "9ff066abd9da49fc670cb528a36f48e5d8b5b64a5127d7e159bbb0ef19875df0",
+    "student.zip": "88bb58322fa42076df6b83fc59cc99253bba4f1dd34de11ef289e260652dc3fc",
     "content.json": "2e411c4f5bc23320e8ffa81fd225bd8f049768f02140944bb8326cb8c47acac9",
     "teacher-guidance.json": "f318a6c0a510b873ea796c52b751df413c3039bc40f507cf60ccb730986195de"
   }

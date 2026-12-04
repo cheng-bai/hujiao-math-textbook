@@ -7,7 +7,7 @@
   "title": "抽样方法",
   "section_json": "batch/sections/bx3/bx3-13-3.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-13-3",
-  "fingerprint": "20e77b1f02733c6fe54c8a7b78e567927bd4e82b16d6f98f68514ae66e769854",
+  "fingerprint": "b0ccd0900dee29da85ec4a0d4cb0b78cdf8b8adc6333781de91a80fe03fc739f",
   "status": "rendered",
   "questions": 13,
   "answers": 13,
@@ -79,9 +79,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "99d43537f14e77b61ab060133b347c59ce6e29cfc3f490138d9502115cb71dc8",
-    "student.html": "5156078c6ad21b9dc36d30c6c9b49051538e77757e9b9687d7c21f957ae8a279",
-    "student.zip": "091009be9cec87d70f08b7279acf821eec38c7cfaf1ede6b7581c4430383d738",
+    "teacher.html": "d8b510fc12f1a6b53f7d9bb9384e0238d26b2a649ddd8f613ce8c3c126111bcb",
+    "student.html": "d8ec73a4e6284c0e2f30079ef91c7724844e868109b6c7519d870864d6116687",
+    "student.zip": "749574dc7f6c755ebf82a66e3b1040cb30c9d8232c143470a11d3c1a70a6133e",
     "content.json": "c39e222e2485466d2d467b96e96ea97fe4edb0131bf20515a1719dd37041ec96",
     "teacher-guidance.json": "0cfa8abe1002cbdfdd71df279afe162e8eaee60e10538f6d588600c4169abb6d"
   }

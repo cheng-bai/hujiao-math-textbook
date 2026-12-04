@@ -7,7 +7,7 @@
   "title": "空间向量基本定理",
   "section_json": "batch/sections/x1/x1-3-2.json",
   "output": "outputs/五册教材教参整合/x1/x1-3-2",
-  "fingerprint": "5f13ecb27efc0e92e05a527537614f95ac5d08132c88b4b73a346cf9533112e2",
+  "fingerprint": "e5fe489f75157415582309eff85315159d457dd2cb34ea3343805a4b496f19e0",
   "status": "rendered",
   "questions": 12,
   "answers": 12,
@@ -127,9 +127,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "955328ca0bb717972f7ee54825f29d455cdbeae4ea8a7b2b9ad54380c4980b74",
-    "student.html": "09cafc2dc0223070dca8297d850e006dd1f7f3a2615e3f712070e974b57520e4",
-    "student.zip": "849fb9cef053183de3ee424e318bb03a439c7aadbbae1a5b9381209708dc9950",
+    "teacher.html": "86e62d38a26a6e4be07847789959aa1dd95b7402ca6085406848ce9e8eb87fb3",
+    "student.html": "2001122c437dbdb5506432be88b2c61fd04c7cef4ae93f57b43003126adaff48",
+    "student.zip": "3ab9654aeddb174c803ac3efe5c82a3a0727c61fb954e5f5c7b4b1ab3d7015dd",
     "content.json": "4c8a4855cfe4b6a5d0565862b06e2476994eb40c4f42e1d4ab3f4221ac237476",
     "teacher-guidance.json": "0746e02b3edc0de03ab222fd1a3e7b69a68956c9a14c452b31a938bc9df44810"
   }

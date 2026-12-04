@@ -7,7 +7,7 @@
   "title": "多面体与旋转体",
   "section_json": "batch/sections/bx3/bx3-11-3.json",
   "output": "outputs/五册教材教参整合/bx3/bx3-11-3",
-  "fingerprint": "174d345448302ad39dabb0bad556fec4bef55a2417b1249452cedee38b0dd1d2",
+  "fingerprint": "d66ac450dccc08bca7b1e33632e4a48d98b55868db806d5ad41626117e4e2d9a",
   "status": "rendered",
   "questions": 9,
   "answers": 9,
@@ -124,9 +124,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "ab3106ebce3e18ace126810ab26035ca5860226b9aae3aa4c5e2fb1becb1a9e2",
-    "student.html": "20a79eabdbe46637cb41c1258c99a44de1781b31669fa1afd091df33887aae18",
-    "student.zip": "8175be51cd84b74660e9bfb797de750c8a207ab590cca869191b2253e861f27e",
+    "teacher.html": "9138e04ea053f105f5f86d1574911779010d59cfadaf37259b241638d19f2a3b",
+    "student.html": "7754c100fe0805016ef08484c7f59d5568fec11ca2d2de196fb13c13dfdc2cde",
+    "student.zip": "cffa446b60d65ac1e36ab650e4d0344f7b3e77810b37864c254e54901b10b32e",
     "content.json": "5478497fc65b7b018c2418ca91eea8e490647e10300b505f02fb6e1138f19c5c",
     "teacher-guidance.json": "a8ba41842db1d0333703cbb195b671b4ceff6c529ba4cce9d0f1229573c506bb"
   }

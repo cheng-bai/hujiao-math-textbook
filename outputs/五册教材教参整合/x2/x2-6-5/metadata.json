@@ -7,7 +7,7 @@
   "title": "二项式定理",
   "section_json": "batch/sections/x2/x2-6-5.json",
   "output": "outputs/五册教材教参整合/x2/x2-6-5",
-  "fingerprint": "69a5045118727cd38b605a2f4a4c134fc2b6a4b85f60ef3182ea1f680163bf9d",
+  "fingerprint": "ecdd3c07c577d0db7ab7d821a4befe71ab0352518ccabc5742b0188c5ebb59ce",
   "status": "rendered",
   "questions": 19,
   "answers": 19,
@@ -127,9 +127,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "2dd343ffe96b05aa0a3e6e63eb3e9b2cf2902920203695280e565643bae5c18f",
-    "student.html": "4bdd4a5fdf52dc4669e5c13adba9916f6645d224306e6513434ec452b28d9b46",
-    "student.zip": "c8dc87229e9910640760232cae5d6cc840aabd9cb3540e370235bffe63f0dbb6",
+    "teacher.html": "ae351cab28486dc2c9708acfd44eab7871eaf109181c69d85e9d7c57c6ab7693",
+    "student.html": "b5420bf59bf0ba8b4d8cd8668853fcf8a1a1e00343b10f18524ae0284dab130a",
+    "student.zip": "e46c03e9883ff7848b75c8fd1301caa9b87d6133a783843b4ca21be0744e7e8f",
     "content.json": "0f6028a34f9309c3fe29b19ed4d032028f12cd964388dc1ea3620f7c29389b54",
     "teacher-guidance.json": "a7cd2dd3881c7a9eba71c672c0a1e9504cd15e74281f43bff83636143eadb9d8"
   }

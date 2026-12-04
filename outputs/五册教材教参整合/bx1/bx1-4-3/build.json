@@ -7,7 +7,7 @@
   "title": "对数函数",
   "section_json": "batch/sections/bx1/bx1-4-3.json",
   "output": "outputs/五册教材教参整合/bx1/bx1-4-3",
-  "fingerprint": "c7c192bc68382ef962c705b6401a2035a5fff514813f046f39e83c5e492b25e4",
+  "fingerprint": "3ac0cd5c219f79d76e767cbab1646333bb3f54bda2fae7901ce50d8abf2d1ee5",
   "status": "rendered",
   "questions": 29,
   "answers": 29,
@@ -195,9 +195,9 @@
   },
   "math_review": "separate",
   "artifact_hashes": {
-    "teacher.html": "ec6c529ecd79c2b301e28e400cf109b3aaaa130c94ebedbb5d32810c76439a71",
-    "student.html": "a519693575266c37db23c5c6566219f58577607394dbbce3c1637b17ac01841d",
-    "student.zip": "feb0225f48ab64c07efacae956b2239b820a427308879f0db1813ae33c2b3304",
+    "teacher.html": "7b65302a2a099ae6a1b0d979d6fa21778f1ddbcaae0876d0c65e341fe370c52c",
+    "student.html": "d3c1c481ec6084917fa68d133a0314c9beea3461ea7c081771d99d15d6b97293",
+    "student.zip": "5a7b068b1798581343e2398501c1b3d0ca182d26b6b5a0851bc6339fe2533387",
     "content.json": "f123c122917aba4d3b8cf8def60c315872b25287e34eb714ea39d43b92338d2b",
     "teacher-guidance.json": "980ac9f6d4dbfcd07584322ef6b806a82300f5ab1a40065fa1531b8cc9b9c001"
   }
