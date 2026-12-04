@@ -305,6 +305,7 @@ const isStudent = document.documentElement.dataset.mode === 'student';
 
 function printSelection() {
   const mode = printForm.elements['print-mode'].value;
+  const style = printForm.elements['print-style']?.value === 'color' ? 'color' : 'simple';
   const scopes = new Set([...printForm.querySelectorAll('[name="print-module"]:checked')].map(el => el.value));
   const categories = new Set([...printForm.querySelectorAll('[name="print-category"]:checked')].map(el => el.value));
   const notes = mode !== 'questions' && !!document.querySelector('#print-notes')?.checked && !isStudent;
@@ -325,7 +326,7 @@ function printSelection() {
       return { source: el, items };
     }).filter(module => module.items.length);
   const questionCount = modules.flatMap(module => module.items).filter(el => el.matches('.question')).length;
-  return { mode, notes, modules, questionCount, answers: !isStudent && (mode === 'all' || mode === 'answers') };
+  return { mode, style, notes, modules, questionCount, answers: !isStudent && (mode === 'all' || mode === 'answers') };
 }
 
 function updatePrintSummary() {
@@ -351,13 +352,19 @@ function buildPrintOutput() {
   const subtitle = document.createElement('p');
   const label = { all: isStudent ? '正文与试题' : '完整内容', text: '正文', questions: '试题', answers: '试题与答案' };
   subtitle.textContent = `${label[selection.mode]} / ${selection.modules.map(module => module.source.dataset.title).join('、')}${selection.questionCount ? ` / ${selection.questionCount}题` : ''}`;
+  if (selection.style === 'color') {
+    subtitle.textContent = [isStudent ? '学生版' : '教师版', label[selection.mode],
+      selection.questionCount ? `${selection.questionCount} 题` : '', selection.notes ? '含教参批注' : ''].filter(Boolean).join(' · ');
+  }
   header.append(title, subtitle);
   fragment.append(header);
   for (const module of selection.modules) {
     const section = document.createElement('section');
     section.className = 'print-module';
     const heading = module.source.querySelector('.section-heading').cloneNode(true);
-    section.append(heading);
+    const sectionTitle = [heading.querySelector('.section-number'), heading.querySelector('h2')]
+      .map(el => el?.textContent.trim()).filter(Boolean).join(' ');
+    if (selection.style !== 'color' || selection.modules.length !== 1 || sectionTitle !== title.textContent) section.append(heading);
     for (const item of module.items) {
       const copy = item.cloneNode(true);
       if (copy.matches('.teacher')) {
@@ -417,6 +424,7 @@ function buildPrintOutput() {
   }
   printOutput.replaceChildren(fragment);
   printOutput.dataset.mode = selection.mode;
+  printOutput.dataset.style = selection.style;
   return selection;
 }
 

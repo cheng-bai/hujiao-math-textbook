@@ -117,6 +117,10 @@ python scripts/batch_validate.py --section batch/sections/x1/x1-2-3.json --force
 
 Pages 在静态部署副本上预渲染 Glisse 总目录和五册分册目录，并为每节师生阅读页生成「本节目录／本册章节」双层侧栏。目录首屏不等待浏览器脚本替换原样式；增强脚本不可用时，仍可使用目录链接和原生折叠。教材正文、锚点和独立学生 ZIP 不变。
 
+线上师生阅读页的「下载彩色 PDF」可直接保存本节 A4 文件：教师版含答案与解析，学生版不含答案。要选择章节范围、题型或是否包含教师批注，请使用「按内容打印」，可选简洁版（默认）或彩色版，再打印或另存为 PDF。
+
+彩色 PDF 由 `tools/glisse/print_edition.py` 在 Glisse 静态发布副本中生成，不提交 PDF 二进制，也不改动学生 ZIP。可在完成 Glisse 构建的干净副本上加 `--section bx2-9-1` 验证单节。
+
 也可部署到其他静态服务器：按上文复制站点文件到新目录，使用 Node.js 24 和 Python 3.12，运行 `npm ci --prefix tools/glisse --ignore-scripts --no-audit --no-fund`、`python3 -m pip install beautifulsoup4==4.15.0`、`python3 tools/glisse/build.py <部署目录>`，再运行 `python3 scripts/check_release.py --site-root <部署目录>` 核对引用。
 
 ## 验证与许可说明

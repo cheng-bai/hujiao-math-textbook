@@ -1,0 +1,55 @@
+.controls .color-download{border-color:#afc5d8;border-radius:6px;color:#1e4478;background:#edf4fc;white-space:nowrap}
+.controls .color-download:hover{background:#dcebf9}
+.color-download:focus-visible,.print-styles .print-choice:has(:focus-visible){outline:2px solid #3677bd;outline-offset:2px}
+.print-styles .print-choice{align-items:flex-start;border-radius:4px}
+.print-styles .print-choice input{margin-top:.42em}
+.print-styles small{display:block;color:#515e58;font-size:.82em}
+
+@page textbook-color{
+  size:A4;
+  margin:14mm 16mm 16mm;
+  @bottom-left{content:"沪教数学";font:8pt "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#515e58}
+  @bottom-right{content:counter(page) " / " counter(pages);font:9pt Georgia,serif;color:#515e58}
+}
+
+#print-output[data-style="color"]{
+  --print-accent:#1e4478;--print-muted:#4a5b71;--print-rule:#b7c8dc;
+  --print-blue:#3677bd;--print-wash:#edf4fc;--print-teal:#00685f;
+  --print-ochre:#984714;--print-answer-wash:#fcf6ed;
+  --print-sans:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  page:textbook-color;line-height:1.58;color:#202b35;print-color-adjust:exact;-webkit-print-color-adjust:exact
+}
+@media screen{
+  body.print-preview #print-output[data-style="color"]{padding:clamp(20px,5vw,16mm)}
+}
+#print-output[data-style="color"] .print-title{background:var(--print-wash);border:0;border-top:3pt solid var(--print-accent);padding:13pt 15pt 11pt;margin:0 0 15pt;break-after:avoid-page}
+#print-output[data-style="color"] .print-title h1{font-size:22pt;line-height:1.3;letter-spacing:0;margin:0 0 5pt;color:var(--print-accent)}
+#print-output[data-style="color"] .print-title p{font:500 9pt/1.5 var(--print-sans);letter-spacing:.25pt;color:var(--print-muted)}
+#print-output[data-style="color"] .section-heading{margin:15pt 0 8pt;padding:0;border:0;gap:7pt}
+#print-output[data-style="color"] .section-heading h2{font-size:14pt;letter-spacing:0;color:var(--print-accent)}
+#print-output[data-style="color"] .section-number{font:600 10pt/1.9 var(--print-sans);color:var(--print-muted)}
+#print-output[data-style="color"] .group-heading{font:650 11pt/1.5 var(--print-sans);margin:11pt 0 7pt;color:var(--print-accent);background:var(--print-wash);border:0;border-left:2pt solid var(--print-blue);padding:4pt 7pt}
+#print-output[data-style="color"] :is(.prose,.question-body,.answer-body) p{margin:4pt 0}
+#print-output[data-style="color"] :is(h2,h3,h4){break-after:avoid-page}
+#print-output[data-style="color"] .prose :is(h2,h3){font-size:11.5pt;margin:9pt 0 4pt;color:var(--print-accent)}
+#print-output[data-style="color"] .question{margin:8pt 0 10pt}
+#print-output[data-style="color"] .question:has(.answer-body > :nth-child(4),.answer-body :is(img,table),.answer-body li:nth-child(3),.print-commentary){break-inside:auto}
+#print-output[data-style="color"] .question-label{font:700 9.5pt/1.45 var(--print-sans);letter-spacing:.15pt;color:var(--print-accent);margin:0 0 3pt}
+#print-output[data-style="color"] .print-answer{background:var(--print-answer-wash);border:0;border-left:1.5pt solid #c88752;margin:5pt 0 0;padding:4pt 8pt;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#print-output[data-style="color"] .print-answer h4{font:650 8.5pt/1.5 var(--print-sans);color:var(--print-ochre);margin:0 0 3pt}
+#print-output[data-style="color"] .answer-body{font-size:inherit;line-height:inherit}
+#print-output[data-style="color"] :is(.key-point,.teacher,.editor,.intro,.print-commentary){border:0;border-left:1pt solid var(--print-rule);margin:7pt 0;padding:2pt 0 2pt 8pt;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#print-output[data-style="color"] .key-point{background:#edf7f4;border-left:1.5pt solid var(--print-teal);padding:4pt 8pt}
+#print-output[data-style="color"] .key-point :is(.key-label,h3){color:var(--print-teal)}
+#print-output[data-style="color"] .key-point h3{margin:1pt 0 3pt}
+#print-output[data-style="color"] :is(.key-label,.eyebrow){font:600 8pt/1.5 var(--print-sans);letter-spacing:.25pt;break-after:avoid-page}
+#print-output[data-style="color"] img{max-height:44mm;margin:5pt auto}
+#print-output[data-style="color"] .print-compact-figures .question-body img{max-height:34mm}
+#print-output[data-style="color"] .math.display{margin:4pt 0;padding:0}
+#print-output[data-style="color"] :is(p,li){orphans:2;widows:2}
+#print-output[data-style="color"] p:has(>img){break-inside:avoid-page}
+#print-output[data-style="color"] .source-table{overflow:visible;margin:5pt 0}
+#print-output[data-style="color"] .source-table table{border-collapse:collapse;max-width:100%;font-size:9pt}
+#print-output[data-style="color"] .source-table :is(th,td){padding:3pt 5pt}
+#print-output[data-style="color"] .source-table th{background:var(--print-wash);color:var(--print-accent);border-bottom-color:var(--print-rule)}
+#print-output[data-style="color"] .source-table tr{break-inside:avoid-page}
